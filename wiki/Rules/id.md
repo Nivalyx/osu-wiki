@@ -1,8 +1,3 @@
----
-outdated_translation: true
-outdated_since: fa08e312da47bec4880d43441fcf7582d7fe5043
----
-
 # Peraturan
 
 Peraturan-peraturan di bawah ini adalah pedoman dasar kami dalam mewujudkan komunitas osu! yang menyenangkan dan ramah bagi semua.
@@ -20,14 +15,14 @@ Peraturan-peraturan di bawah ini adalah pedoman dasar kami dalam mewujudkan komu
 ## Peraturan obrolan
 
 1. **Hormatilah pengguna lain di dalam kanal obrolan, dan hindari mengirimkan pesan yang membanjiri layar (*flooding*) atau yang bertubi-tubi (*spamming*).** Satu orang yang obrolannya menghabiskan hingga separuh layar tentunya akan membuat pengguna lain merasa terganggu. Orang lain juga ingin mengobrol!
-2. **Biarkan masalah yang ada di dalam obrolan ditangani oleh para moderator.** Gunakan [perintah `!report`](/wiki/Reporting_bad_behaviour) untuk melapor kepada para moderator dan biarkan mereka menyelesaikan masalah ini.
+2. **Biarkan masalah di dalam obrolan ditangani oleh para moderator.** Gunakan [perintah `!report`](/wiki/Reporting_bad_behaviour) untuk melapor kepada para moderator dan biarkan mereka menyelesaikan masalah ini.
 3. **Apabila seseorang di-silence atau dibatasi, abaikan mereka dan jangan mulai membicarakannya.** Pada saat seseorang dibatasi, kasus mereka hanya akan melibatkan pihak administrasi osu! dan diri mereka sendiri.
-4. **Terus junjung sportivitas dan jangan memberi perhatian kepada para pemain yang berbuat curang atau dengan sengaja memicu keributan.** Sayangnya, orang-orang seperti ini akan selalu ada, dan semakin mereka diberi perhatian, semakin pula mereka akan bisa menjadi-jadi. Laporkan mereka melalui perintah `!report` atau tombol laporan pada halaman profil mereka dan lanjutkan kegiatanmu seperti biasa.
+4. **Terus junjung sportivitas dan jangan memberi perhatian kepada pemain yang berbuat curang atau dengan sengaja memicu keributan.** Sayangnya, orang-orang seperti ini akan selalu ada, dan semakin mereka diberi perhatian, semakin pula mereka bisa menjadi-jadi. Laporkan mereka melalui perintah `!report` atau tombol laporan pada halaman profil mereka dan lanjutkan kegiatanmu seperti biasa.
 5. **Jagalah agar obrolan yang ada tetap bersih dan aman untuk komunitas segala usia, dan hindari topik NSFW sebisa mungkin.** Topik yang demikian tidak layak bagi komunitas yang terbuka bagi semua. Kamu bebas untuk mengirimkan apa pun kepada pengguna lain melalui pesan pribadi (selama tidak melampaui batas), tapi segala sesuatunya yang dikirim ke ruang publik harus aman bagi semua orang.
 6. **Bijaksanalah dengan apa yang kamu bagikan kepada orang lain, terutama apabila hal ini bisa mengganggu kenyamanan bersama atau bersifat sangat vulgar.** Apabila kamu harus berpikir dua kali sebelum mengirimkan sesuatu, bisa jadi hal ini memang tidak layak untuk dibagikan. Hindari hal-hal yang mengandung cahaya yang berkilat, kebengisan, gambar kekerasan, atau unsur eksplisit lainnya, serta selalu camkan [Pertimbangan konten visual](Visual_Content_Considerations) yang berlaku.
 7. **Jagalah agar tautan yang dikirim agar tetap tertuju pada situs web yang legal dan sesuai topik.** Tautan yang mengarah kepada situs streaming (terlepas dari yang sudah berizin) atau situs bajakan/"*warez*" tidak dibenarkan. Mengiklankan siaran Twitch yang menyiarkan permainan lain selain osu! tidak dilarang, tapi HANYA pada kanal `#videogames`.
 8. **Jangan iklankan server obrolan pihak ketiga mana pun, termasuk server/grup Discord atau Teamspeak.** Obrolan osu! pada utamanya ditujukan untuk berbincang-bincang seputar osu!, bukan untuk mempromosikan server pribadimu. Undanglah pengguna lain melalui pesan pribadi apabila kamu benar-benar perlu.
-9. **Pada kanal khusus bahasa tertentu, kamu harus berbicara dengan bahasa yang sesuai di dalamnya (semisal bahasa Inggris untuk kanal `#english`, bahasa Thailand untuk kanal `#thai`, dsb.).** Pada kanal lainnya yang tidak terikat bahasa, bahasa yang digunakan adalah bahasa Inggris. Meskipun demikian, kamu bebas untuk mengobrol dalam bahasa apa pun pada kanal `#lobby` dan `#help`. *Catatan: Para anggota [staf moderasi](/wiki/People/Global_Moderation_Team) tidak wajib mematuhi peraturan ini pada saat bertugas.*
+9. **Pada kanal khusus bahasa tertentu, kamu harus berbicara dengan bahasa yang sesuai di dalamnya (semisal bahasa Inggris untuk kanal `#english`, bahasa Thailand untuk kanal `#thai`, dsb.).** Pada kanal lainnya yang tidak terikat bahasa, bahasa yang digunakan adalah bahasa Inggris. Meski begitu, kamu bebas untuk mengobrol dalam bahasa apa pun pada kanal `#lobby` dan `#help`. *Catatan: Para anggota [staf moderasi](/wiki/People/Global_Moderation_Team) tidak wajib mematuhi peraturan ini pada saat bertugas.*
 
 ## Peraturan forum
 
