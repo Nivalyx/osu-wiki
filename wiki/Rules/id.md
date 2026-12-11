@@ -33,7 +33,7 @@ Peraturan-peraturan di bawah ini adalah pedoman dasar kami dalam mewujudkan komu
 5. **Pergunakanlah tanda tangan (*signature*) dan avatar yang wajar.** Apabila kamu menggunakan gambar yang beranimasi, pastikan agar gambar ini tidak berkilat secara berlebihan. Gunakanlah berkas gambar yang tidak berukuran terlalu besar (di bawah 500 KB apabila memungkinkan) agar kamu tidak sampai membebani pengguna lain dengan koneksi internet yang lebih lambat.
 6. **Jangan mengirimkan iklan, tautan rujukan, atau konten lainnya yang bersifat intrusif.** Hal-hal seperti tautan afiliasi dan rujukan hanya akan mengganggu pengguna lain. Peraturan ini juga meliputi konten yang bisa termuat atau terputar dengan sendirinya.
 7. **Menautkan aplikasi atau program yang asal-usulnya tidak jelas tidak diperbolehkan.** Sederhananya, apabila ada keraguan akan legalitas suatu aplikasi, aplikasi ini tidak layak untuk dibagikan.
-8. **Menautkan aplikasi atau program yang dibuat dengan bantuan alat AI generatif dalam  tidak diperbolehkan.**
+8. **Menautkan aplikasi atau program yang dibuat dengan bantuan alat AI generatif dalam bentuk apa pun tidak diperbolehkan.**
 
 ## Peraturan pengunggahan beatmap
 
