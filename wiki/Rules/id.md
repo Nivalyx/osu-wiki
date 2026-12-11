@@ -69,4 +69,4 @@ Pelanggaran berat yang sudah jauh melampaui ruang lingkup peraturan kami dan mas
 
 ## Catatan
 
-[^macros]: Mengubah kaitan tombol ke K1 dan K2 tidak dilarang selama menekan tombol menghasilkan tindakan penekanan dan melepas tombol menghasilkan tindakan pelepasan pada tombol yang terkait. Sebaliknya, mengaitkan penekanan ke pelepasan atau mengatur agar satu tombol melakukan lebih dari satu pasang tindakan penekanan/pelepasan tidak diizinkan.
+[^macros]: Mengubah kaitan tombol ke K1 dan K2 tidak dilarang selama menekan tombol menghasilkan tindakan penekanan dan melepas tombol menghasilkan tindakan pelepasan pada tombol yang terkait. Sebaliknya, mengaitkan penekanan ke pelepasan atau mengatur agar satu tombol melakukan lebih dari satu pasang tindakan penekanan/pelepasan tidak diperbolehkan.
