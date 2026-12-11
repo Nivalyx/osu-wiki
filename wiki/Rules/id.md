@@ -56,7 +56,7 @@ Hukuman-hukuman ini bisa meliputi (*namun tidak terbatas pada*):
 - Hilangnya hak untuk menyunting atau mengubah halaman pengguna atau rincian profilmu.
 - Hilangnya hak untuk bermain atau berpartisipasi pada turnamen yang diselenggarakan secara resmi (yang dikenal dengan istilah [larangan turnamen](/wiki/Help_centre/Tournament_sanctions#tournament-bans)).
 
-Durasi [silence](/wiki/Help_centre/Silences) dan hukuman lainnya yang kamu terima akan **secara otomatis** berlipat ganda untuk setiap pelanggaran yang kamu lakukan. Para pengguna yang sudah berulang kali melanggar akan kehilangan hak-haknya di atas untuk jangka waktu yang semakin lama dengan semakin banyaknya mereka melanggar.
+Durasi [silence](/wiki/Help_centre/Silences) dan hukuman-hukuman lainnya akan **secara otomatis** berlipat ganda untuk setiap pelanggaran yang kamu lakukan. Para pengguna yang sudah berulang kali melanggar akan kehilangan hak-haknya di atas untuk jangka waktu yang semakin lama dengan semakin banyaknya mereka melanggar.
 
 Pelanggaran tertentu memiliki durasi hukuman silence minimal yang lebih panjang (pada umumnya 43 jam atau lebih), yang pada umumnya hanya dijatuhkan bagi pelanggaran yang sangat berat seperti penyebaran konten vulgar serta pelecehan berlebihan terhadap pengguna lain.
 
