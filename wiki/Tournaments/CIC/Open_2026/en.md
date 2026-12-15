@@ -109,6 +109,35 @@ The complete list of player registrations can be found [here](https://wybin.xyz/
 
 ## Mappools
 
+### Finals (week 2)
+
+**[Download the mappack here! (218 MB)](https://drive.google.com/file/d/1gMtZsARvFPl9viD-FbrO84RQKcb9pr9p/view?usp=drivesdk)**
+
+- No Mod
+  1. [Fleshgod Apocalypse - The Fool (SspoksS) \[My Imprisonment\]](https://osu.ppy.sh/beatmapsets/2583863#osu/6058470)
+  2. [BilliumMoto - life flashes before weeb eyes (Sololiquy) \[Deluge+\]](https://osu.ppy.sh/beatmapsets/2670549#osu/6058939)
+  3. [Coconami - e\_6 i\_1 all is ref is bell is none (Cruwev) \[cruw & Dika's ringing belfry\]](https://osu.ppy.sh/beatmapsets/2670488#osu/6058752)
+  4. [Azusa Tadokoro - 1HOPE SNIPER (Zvenx) \[Jumpshoot\]](https://osu.ppy.sh/beatmapsets/2670451#osu/6058532)
+  5. [WangleLine - FULL MOON (Bunnrei) \[CATHARSIS\]](https://osu.ppy.sh/beatmapsets/2670595#osu/6059142)
+- Hidden
+  1. [25-ji, Nightcord de. x Hatsune Miku - Gehenna (-Rustyy) \[Rustyy & Mochi's Hopelessness\]](https://osu.ppy.sh/beatmapsets/2198786#fruits/4653094)
+  2. [Primastella - Koigokoro (-Miya) \[Insane\]](https://osu.ppy.sh/beatmapsets/2662618#fruits/6031632)
+  3. [Frateloz - /CATASTROPHIC/-/MECHANISM/ (EpanPan) \[/FiN4LS/-/HiDD3N E/-/CiC0 2-26/\]](https://osu.ppy.sh/beatmapsets/2662671#fruits/6031772)
+- Hard Rock
+  1. [Cubey - Acedia (Beepu) \[Creeping Indolent Catch Oblivion (CICO ver.)\]](https://osu.ppy.sh/beatmapsets/2662575#fruits/6031529)
+  2. [ByStarStruck - Strelitzia (Madoka Ayukawa) \[Radiance\]](https://osu.ppy.sh/beatmapsets/2662581#fruits/6031540)
+  3. [Attoclef - Cadmium Lemon Candy (Sololiquy) \[Overdose\]](https://osu.ppy.sh/beatmapsets/2662585#fruits/6031549)
+- Double Time
+  1. [FROZEN QUALIA - M'aider (\[ Azu- \]) \[Wishing a Moment of Sympathy\]](https://osu.ppy.sh/beatmapsets/2662588#fruits/6031553)
+  2. [KNOWER - Time Traveler (autofanboy) \[Go Backwards!\]](https://osu.ppy.sh/beatmapsets/2198875#fruits/4653272)
+  3. [Various Artists - Super \* Affection (Zvenx) \[Overdose (CICO edit)\]](https://osu.ppy.sh/beatmapsets/2663018#fruits/6032931)
+  4. [The Weeknd - In Your Eyes (SspoksS) \[tfc's Tears\]](https://osu.ppy.sh/beatmapsets/2512610#fruits/5574109)
+- Free Mod
+  1. [MetaHumanBoi - ILLUSTRIOUS DRIFTERS (\[ Azu- \]) \[ENGINE ON!\]](https://osu.ppy.sh/beatmapsets/2662597#fruits/6031577)
+  2. [Franzl Lang - Auf Und Auf Voll Lebenslust (Zvenx) \[Legendares Meisterwerk (CICO edit)\]](https://osu.ppy.sh/beatmapsets/2663019#fruits/6032933)
+- Tiebreaker
+  1. **[Autezz - HYPERCHROMAPHANTASMATICNEUROMORPHOGENESIS (dika312) \[SPECTACULARDECOMPOSITION\]](https://osu.ppy.sh/beatmapsets/2662609#fruits/6031598)**
+
 ### Finals (week 1)
 
 **[Download the mappack here! (218 MB)](https://drive.google.com/file/d/1gMtZsARvFPl9viD-FbrO84RQKcb9pr9p/view?usp=drivesdk)**
