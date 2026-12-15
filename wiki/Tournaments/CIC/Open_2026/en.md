@@ -266,6 +266,22 @@ The complete list of player registrations can be found [here](https://wybin.xyz/
 
 ## Match results
 
+### Finals (week 1)
+
+Saturday, 5 December 2026:
+
+| Bracket | Player 1 |  |  | Player 2 | Match link |
+| :-: | --: | :-: | :-: | :-- | :-- |
+| Lower | [- N a g i -](https://osu.ppy.sh/users/2956936) ::{ flag=CN }:: | 2 | **7** | ::{ flag=TW }:: **[eauikk](https://osu.ppy.sh/users/1177233)** | [#1](https://osu.ppy.sh/community/matches/122257994) |
+| Upper | [SirGonzaxz](https://osu.ppy.sh/users/17309439) ::{ flag=AR }:: | 3 | **7** | ::{ flag=KR }:: **[qwhj79](https://osu.ppy.sh/users/7547506)** | [#1](https://osu.ppy.sh/community/matches/122258069) |
+| Lower | **[Boltico](https://osu.ppy.sh/users/5297904)** ::{ flag=PE }:: | **7** | 3 | ::{ flag=CL }:: [Aryssiel](https://osu.ppy.sh/users/2389481) | [#1](https://osu.ppy.sh/community/matches/122259905) |
+
+Sunday, 6 December 2026:
+
+| Bracket | Player 1 |  |  | Player 2 | Match link |
+| :-: | --: | :-: | :-: | :-- | :-- |
+| Lower | **[Boltico](https://osu.ppy.sh/users/5297904)** ::{ flag=PE }:: | **7** | 5 | ::{ flag=TW }:: [eauikk](https://osu.ppy.sh/users/1177233) | [#1](https://osu.ppy.sh/community/matches/122261544) |
+
 ### Semifinals
 
 Friday, 20 November 2026:
