@@ -120,13 +120,13 @@ The complete list of player registrations can be found [here](https://wybin.xyz/
   4. [Azusa Tadokoro - 1HOPE SNIPER (Zvenx) \[Jumpshoot\]](https://osu.ppy.sh/beatmapsets/2670451#osu/6058532)
   5. [WangleLine - FULL MOON (Bunnrei) \[CATHARSIS\]](https://osu.ppy.sh/beatmapsets/2670595#osu/6059142)
 - Hidden
-  1. [25-ji, Nightcord de. x Hatsune Miku - Gehenna (-Rustyy) \[Rustyy & Mochi's Hopelessness\]](https://osu.ppy.sh/beatmapsets/2198786#fruits/4653094)
-  2. [Primastella - Koigokoro (-Miya) \[Insane\]](https://osu.ppy.sh/beatmapsets/2662618#fruits/6031632)
-  3. [Frateloz - /CATASTROPHIC/-/MECHANISM/ (EpanPan) \[/FiN4LS/-/HiDD3N E/-/CiC0 2-26/\]](https://osu.ppy.sh/beatmapsets/2662671#fruits/6031772)
+  1. [Rigel Theatre - Aventyr Till Norrland (dika312) \[Froide\]](https://osu.ppy.sh/beatmapsets/2670422#osu/6058443)
+  2. [Masako Oogami & Nobuhide Isayama - Night And Day (ExGon) \[St. Elmo's Fire\]](https://osu.ppy.sh/beatmapsets/2670638#osu/6059328)
+  3. [Riprider - ENC0DED : ENTR0PY (SspoksS) \[UNDER C0NTR0L (CICO Story Edit)\]](https://osu.ppy.sh/beatmapsets/2670437#osu/6058505)
 - Hard Rock
-  1. [Cubey - Acedia (Beepu) \[Creeping Indolent Catch Oblivion (CICO ver.)\]](https://osu.ppy.sh/beatmapsets/2662575#fruits/6031529)
-  2. [ByStarStruck - Strelitzia (Madoka Ayukawa) \[Radiance\]](https://osu.ppy.sh/beatmapsets/2662581#fruits/6031540)
-  3. [Attoclef - Cadmium Lemon Candy (Sololiquy) \[Overdose\]](https://osu.ppy.sh/beatmapsets/2662585#fruits/6031549)
+  1. [ArXe - Greed ov Saqr (feat. Xinely) (Daletto) \[Daletto & Mochi's Darah di Pasir\]](https://osu.ppy.sh/beatmapsets/2670426#osu/6058462)
+  2. [Sleeping Pola - Upper Tokyo Themepark Syndrome (Spectator) \[Deluge\]](https://osu.ppy.sh/beatmapsets/2670619#osu/6059283)
+  3. [ISOMERZ (DJ Raisei + seatrus) - Symmetric (Zyzyx) \[Flawless\]](https://osu.ppy.sh/beatmapsets/1853030#osu/3807464)
 - Double Time
   1. [FROZEN QUALIA - M'aider (\[ Azu- \]) \[Wishing a Moment of Sympathy\]](https://osu.ppy.sh/beatmapsets/2662588#fruits/6031553)
   2. [KNOWER - Time Traveler (autofanboy) \[Go Backwards!\]](https://osu.ppy.sh/beatmapsets/2198875#fruits/4653272)
