@@ -128,15 +128,15 @@ The complete list of player registrations can be found [here](https://wybin.xyz/
   2. [Sleeping Pola - Upper Tokyo Themepark Syndrome (Spectator) \[Deluge\]](https://osu.ppy.sh/beatmapsets/2670619#osu/6059283)
   3. [ISOMERZ (DJ Raisei + seatrus) - Symmetric (Zyzyx) \[Flawless\]](https://osu.ppy.sh/beatmapsets/1853030#osu/3807464)
 - Double Time
-  1. [FROZEN QUALIA - M'aider (\[ Azu- \]) \[Wishing a Moment of Sympathy\]](https://osu.ppy.sh/beatmapsets/2662588#fruits/6031553)
-  2. [KNOWER - Time Traveler (autofanboy) \[Go Backwards!\]](https://osu.ppy.sh/beatmapsets/2198875#fruits/4653272)
-  3. [Various Artists - Super \* Affection (Zvenx) \[Overdose (CICO edit)\]](https://osu.ppy.sh/beatmapsets/2663018#fruits/6032931)
-  4. [The Weeknd - In Your Eyes (SspoksS) \[tfc's Tears\]](https://osu.ppy.sh/beatmapsets/2512610#fruits/5574109)
+  1. [Porno Graffitti - Melissa (Des9) \[Don't forget 3.oct.11\]](https://osu.ppy.sh/beatmapsets/2670551#osu/6058943)
+  2. [callasoiled - nilit (Natsuko) \[reinitialize\]](https://osu.ppy.sh/beatmapsets/2670441#osu/6058513)
+  3. [yuikonnu & ayaponzu\* - Super Nuko World (Natsuko) \[Nya\~\]](https://osu.ppy.sh/beatmapsets/2670442#osu/6058514)
+  4. [FictionJunction - synchronicity (Madoka Ayukawa) \[Bittersweet\]](https://osu.ppy.sh/beatmapsets/2670444#osu/6058516)
 - Free Mod
-  1. [MetaHumanBoi - ILLUSTRIOUS DRIFTERS (\[ Azu- \]) \[ENGINE ON!\]](https://osu.ppy.sh/beatmapsets/2662597#fruits/6031577)
-  2. [Franzl Lang - Auf Und Auf Voll Lebenslust (Zvenx) \[Legendares Meisterwerk (CICO edit)\]](https://osu.ppy.sh/beatmapsets/2663019#fruits/6032933)
+  1. [celtix - Baryogenesis (Vaqu) \[Ethereal Sublimation\]](https://osu.ppy.sh/beatmapsets/2401778#osu/5208269)
+  2. [Krasper2 - precipitation (Dika312) \[unpredict\]](https://osu.ppy.sh/beatmapsets/2670452#osu/6058533)
 - Tiebreaker
-  1. **[Autezz - HYPERCHROMAPHANTASMATICNEUROMORPHOGENESIS (dika312) \[SPECTACULARDECOMPOSITION\]](https://osu.ppy.sh/beatmapsets/2662609#fruits/6031598)**
+  1. **[ZxNX & takehirotei feat. sheirara - Requiem (-Ken) \[Final Testament\]](https://osu.ppy.sh/beatmapsets/2670482#osu/6058669)**
 
 ### Finals (week 1)
 
