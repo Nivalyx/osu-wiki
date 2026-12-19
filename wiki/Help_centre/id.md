@@ -14,7 +14,7 @@ tags:
 
 # Pusat bantuan
 
-Mengalami masalah? Kami siap untuk membantu! Pada halaman ini, kamu bisa menemukan solusi dari berbagai masalah yang umum dijumpai. Apabila masalahmu tidak terliput di sini atau terus menjadi-jadi seiring waktunya, kirimkan email kepada kami pada alamat [support@ppy.sh](mailto:support@ppy.sh). Di samping itu, kamu juga dapat meminta bantuan kepada para pengguna lainnya melalui [forum Help](https://osu.ppy.sh/community/forums/5).
+Mengalami masalah? Kami siap untuk membantu! Periksalah artikel-artikel di bawah ini, kamu bisa menemukan solusi dari berbagai masalah yang umum dijumpai. Apabila masalahmu tidak terliput di sini atau terus menjadi-jadi seiring waktunya, kirimkan email kepada kami pada alamat [support@ppy.sh](mailto:support@ppy.sh). Di samping itu, kamu juga dapat meminta bantuan kepada para pengguna lainnya melalui [forum Help](https://osu.ppy.sh/community/forums/5).
 
 ## Bagian {id=sections}
 
