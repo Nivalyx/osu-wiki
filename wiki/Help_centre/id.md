@@ -75,9 +75,9 @@ Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas log 
 
 **Frame Time Graph adalah fitur osu! yang bisa membantu kami untuk memperoleh informasi lebih lanjut seputar masalah kinerja yang kamu hadapi.**
 
-Pada saat kamu dihadapkan dengan masalah kinerja yang rumit, Frame Time Graph merupakan alat yang ampuh bagi kami untuk mendiagnosa dan menemukan solusi atas masalahmu.
+Pada saat kamu dihadapkan dengan masalah kinerja yang rumit, Frame Time Graph adalah alat yang ampuh bagi kami untuk mendiagnosa dan menemukan solusi atas masalahmu.
 
-Apabila anggota tim layanan dukungan kami memintamu untuk mengambil tangkapan layar atau video dengan Frame Time Graph di dalamnya, berikut merupakan langkah-langkah yang dapat kamu ikuti:
+Apabila anggota tim layanan dukungan kami memintamu untuk mengambil tangkapan layar atau video dengan tampilan Frame Time Graph yang terbuka, berikut adalah langkah-langkahnya:
 
 1. Buka osu!.
 2. Tekan `Ctrl` + `F11` untuk mengakses Frame Time Graph.
