@@ -41,7 +41,7 @@ Silakan pilih bagian pusat bantuan yang paling menggambarkan masalahmu untuk men
 
 Berkas ini sangat berguna untuk dimiliki dan bisa menyelesaikan masalah yang sangat rumit sekalipun dengan mudah.
 
-Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas log ini, berikut merupakan langkah-langkah yang dapat kamu ikuti:
+Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas ini, berikut adalah langkah-langkah yang bisa kamu ikuti:
 
 1. Buka osu!.
 2. Klik tombol `Options` yang terdapat pada menu utama atau tekan `CTRL` + `O`.
