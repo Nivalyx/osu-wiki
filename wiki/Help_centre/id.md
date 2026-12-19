@@ -18,9 +18,9 @@ Menemui suatu masalah? Kami siap untuk membantu! Pada halaman ini, kamu bisa men
 
 ## Bagian {id=sections}
 
-Silakan pilih bagian pusat bantuan yang paling menggambarkan masalahmu untuk menemukan solusi yang sesuai.
+Silakan pilih bagian pusat bantuan yang paling menggambarkan masalahmu untuk menemukan solusi yang sesuai untuk masalah ini.
 
-| Bagian | Topik yang terlingkup |
+| Bagian | Area yang terlingkup |
 | :-- | :-- |
 | [Akun](/wiki/Help_centre/Account) | osu!supporter, entri masuk dan pemulihan akses, perubahan nama pengguna, data profil |
 | [Pembatasan akun](/wiki/Help_centre/Account_restrictions) | Segala hal seputar pembatasan akun (*account restriction*): garis besar, proses banding, alasan umum, masa tenggang |
