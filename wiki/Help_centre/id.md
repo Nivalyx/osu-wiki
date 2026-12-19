@@ -39,7 +39,7 @@ Silakan pilih bagian pusat bantuan yang paling menggambarkan masalahmu untuk men
 
 **Berkas log adalah berkas rekaman terperinci yang mencatat apa-apa saja yang dilakukan oleh klien permainan dari waktu ke waktu. Kami bisa menggunakan berkas ini untuk membantu menentukan apa penyebab dari masalahmu.**
 
-Walaupun terkesan sepele, berkas ini sangat berguna dan dapat menjadikan masalah yang sangat rumit sekalipun terselesaikan dengan mudah.
+Berkas ini sangat berguna dan bisa menyelesaikan masalah yang sangat rumit sekalipun dengan mudah.
 
 Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas log ini, berikut merupakan langkah-langkah yang dapat kamu ikuti:
 
