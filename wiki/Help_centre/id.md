@@ -22,16 +22,16 @@ Silakan pilih bagian pusat bantuan yang paling menggambarkan masalahmu untuk men
 
 | Bagian | Area yang terlingkup |
 | :-- | :-- |
-| [Akun](/wiki/Help_centre/Account) | osu!supporter, entri masuk dan pemulihan akses, perubahan nama pengguna, data profil |
-| [Pembatasan akun](/wiki/Help_centre/Account_restrictions) | Segala hal seputar pembatasan akun (*account restriction*): garis besar, proses banding, alasan umum, masa tenggang |
+| [Akun](/wiki/Help_centre/Account) | osu!supporter, entri masuk dan pemulihan akses, perubahan nama, data profil |
+| [Pembatasan akun](/wiki/Help_centre/Account_restrictions) | Segala sesuatunya tentang pembatasan akun: garis besar, proses banding, alasan umum dan masa tenggang |
 | [Pembuatan beatmap dan editor](/wiki/Help_centre/Beatmapping) | Pengelolaan beatmap, kepemilikan beatmap, sistem kuota beatmap (*beatmap slots*) |
 | [Klien](/wiki/Help_centre/Client) | Bug dan crash, permainan, koneksi, kinerja |
 | [Instalasi dan pendaftaran](/wiki/Help_centre/Installation_and_registration) | Mengunduh permainan, membuat akun |
-| [Silence](/wiki/Help_centre/Silences) | Segala hal seputar pembungkaman (*silence*): garis besar, proses banding, alasan umum |
+| [Silence](/wiki/Help_centre/Silences) | Segala sesuatunya tentang silence: garis besar, proses banding, alasan umum |
 | [osu!store](/wiki/Help_centre/Store) | Cendera mata |
-| [Sanksi turnamen](/wiki/Help_centre/Tournament_sanctions) | Segala hal seputar sanksi turnamen (*tournament sanctions*): garis besar, alasan umum, masa tenggang |
-| [Beralih ke lazer](/wiki/Help_centre/Upgrading_to_lazer) | Proses migrasi menuju [versi osu! utama yang akan datang](/wiki/Client/Release_stream/Lazer) |
-| [Situs web](/wiki/Help_centre/Website) | Memblokir pengguna, menghubungi layanan dukungan, tampilan situs web |
+| [Sanksi turnamen](/wiki/Help_centre/Tournament_sanctions) | Segala sesuatunya tentang sanksi turnamen: garis besar, alasan umum, masa tenggang |
+| [Meningkatkan ke lazer](/wiki/Help_centre/Upgrading_to_lazer) | Migrasi menuju [versi osu! utama yang akan datang](/wiki/Client/Release_stream/Lazer) |
+| [Situs web](/wiki/Help_centre/Website) | Memblokir pengguna, menghubungi layanan dukungan, tampilan situs |
 
 ## Bantu kami memahami masalahmu {id=diagnostics}
 
