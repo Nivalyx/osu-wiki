@@ -50,7 +50,7 @@ Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas ini,
 5. Apabila pada langkah sebelumnya kamu mengganti versi osu! yang kamu gunakan, nyalakan ulang osu! melalui tombol yang muncul pada sisi bawah layar.
 6. Klik kembali tombol `Options` dan pilih `Buka folder osu!`.
 7. Pada jendela yang terbuka, tuju direktori `Logs`.
-8. Pilih berkas log yang dibutuhkan (tim layanan dukungan kami akan memberitahukanmu berkas mana saja yang harus kamu ambil) dan lampirkan berkas ini pada tiket layanan dukungan atau postingan forum yang kamu buat.
+8. Pilih berkas log yang dibutuhkan (tim layanan dukungan kami akan memberitahukanmu berkas mana saja yang harus kamu ambil), dan lampirkan berkas ini pada tiket layanan dukungan atau postingan forum milikmu.
 
 ### Event Viewer {id=event-viewer}
 
