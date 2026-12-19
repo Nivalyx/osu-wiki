@@ -41,7 +41,7 @@ Silakan pilih bagian pusat bantuan yang paling menggambarkan masalahmu untuk men
 
 Berkas ini sangat berguna untuk dimiliki dan bisa menyelesaikan masalah yang sangat rumit sekalipun dengan mudah.
 
-Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas ini, berikut adalah langkah-langkah yang bisa kamu ikuti:
+Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas ini, berikut adalah langkah-langkahnya:
 
 1. Buka osu!.
 2. Klik tombol `Options` yang ada pada menu utama atau tekan `CTRL` + `O`.
@@ -58,7 +58,7 @@ Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas ini,
 
 Pada saat osu! mengalami crash, terkadang osu! tidak memiliki cukup waktu untuk bisa merekam kejadian ini. Dalam situasi yang demikian, satu-satunya cara untuk memperoleh berkas rekaman ini adalah melalui Event Viewer.
 
-Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas log di Event Viewer, berikut merupakan langkah-langkah yang dapat kamu ikuti:
+Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas log di Event Viewer, berikut adalah langkah-langkahnya:
 
 1. Setelah osu! mengalami crash, tekan `Win` + `R` untuk membuka kotak dialog Run.
 2. Pada kolom pencarian yang tertera, ketik `eventvwr` dan tekan `Enter`. Hal ini akan membuka Event Viewer.
