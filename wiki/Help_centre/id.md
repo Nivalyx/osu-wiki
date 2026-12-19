@@ -54,7 +54,7 @@ Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas ini,
 
 ### Event Viewer {id=event-viewer}
 
-**Event Viewer merupakan komponen bawaan Windows yang dapat digunakan untuk menelisik rekam kejadian suatu crash pada saat osu! tidak merekam data apa pun. Rekaman crash ini dapat digunakan untuk menentukan apa penyebab dari masalahmu.**
+**Event Viewer adalah komponen bawaan Windows yang bisa digunakan untuk menelisik rekam kejadian suatu crash pada saat osu! tidak merekam data apa pun. Rekaman crash ini bisa digunakan untuk menentukan apa penyebab dari masalahmu.**
 
 Pada saat osu! mengalami crash secara tiba-tiba, terkadang osu! tidak memiliki cukup waktu untuk mencatat apa-apa saja yang terjadi. Dalam situasi yang demikian, satu-satunya cara untuk memperoleh berkas rekaman ini adalah melalui Event Viewer.
 
