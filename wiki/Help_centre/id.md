@@ -44,9 +44,9 @@ Berkas ini sangat berguna untuk dimiliki dan bisa menyelesaikan masalah yang san
 Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas ini, berikut adalah langkah-langkah yang bisa kamu ikuti:
 
 1. Buka osu!.
-2. Klik tombol `Options` yang terdapat pada menu utama atau tekan `CTRL` + `O`.
+2. Klik tombol `Options` yang ada pada menu utama atau tekan `CTRL` + `O`.
 3. Ketik `release` pada kolom pencarian yang muncul. Kamu akan melihat versi osu! yang sedang kamu gunakan.
-4. Pastikan kamu sedang berada pada osu! versi `Eksperimental (Cutting Edge)`.
+4. Pastikan versi rilis ini sedang terpasang ke `Eksperimental (Cutting Edge)`.
 5. Apabila pada langkah sebelumnya kamu mengganti versi osu! yang kamu gunakan, nyalakan ulang osu! melalui tombol yang muncul pada sisi bawah layar.
 6. Klik kembali tombol `Options` dan pilih `Buka folder osu!`.
 7. Pada jendela yang terbuka, tuju direktori `Logs`.
