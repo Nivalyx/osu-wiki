@@ -73,7 +73,7 @@ Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas log 
 
 ### Frame Time Graph {id=frame-time-graph}
 
-**Frame Time Graph merupakan fitur osu! yang dapat membantu kami untuk memperoleh informasi lebih lanjut seputar masalah kinerja yang kamu hadapi.**
+**Frame Time Graph adalah fitur osu! yang bisa membantu kami untuk memperoleh informasi lebih lanjut seputar masalah kinerja yang kamu hadapi.**
 
 Pada saat kamu dihadapkan dengan masalah kinerja yang rumit, Frame Time Graph merupakan alat yang ampuh bagi kami untuk mendiagnosa dan menemukan solusi atas masalahmu.
 
