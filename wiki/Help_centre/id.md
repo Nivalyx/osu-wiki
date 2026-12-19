@@ -10,13 +10,11 @@ tags:
   - masalah
   - permasalahan
   - kehilangan
-outdated_translation: true
-outdated_since: 27d8ce21c885e6af9dbf9b652df06c287c87e622
 ---
 
 # Pusat bantuan
 
-Mengalami masalah dengan sesuatu? Kami siap untuk membantumu! Pada halaman ini, kamu dapat menemukan solusi dari berbagai masalah yang umum dijumpai. Apabila masalahmu tidak terliput di sini atau terus menjadi-jadi seiring waktunya, kirimkan email kepada kami pada alamat [support@ppy.sh](mailto:support@ppy.sh). Di samping itu, kamu juga dapat meminta bantuan kepada para pengguna lainnya melalui [forum Help](https://osu.ppy.sh/community/forums/5).
+Menemui suatu masalah? Kami siap untuk membantu! Pada halaman ini, kamu bisa menemukan solusi dari berbagai masalah yang umum dijumpai. Apabila masalahmu tidak terliput di sini atau terus menjadi-jadi seiring waktunya, kirimkan email kepada kami pada alamat [support@ppy.sh](mailto:support@ppy.sh). Di samping itu, kamu juga dapat meminta bantuan kepada para pengguna lainnya melalui [forum Help](https://osu.ppy.sh/community/forums/5).
 
 ## Bagian {id=sections}
 
