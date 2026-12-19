@@ -50,7 +50,7 @@ Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas ini,
 5. Apabila pada langkah sebelumnya kamu mengganti versi osu! yang kamu gunakan, nyalakan ulang osu! melalui tombol yang muncul pada sisi bawah layar.
 6. Klik kembali tombol `Options` dan pilih `Buka folder osu!`.
 7. Pada jendela yang terbuka, tuju direktori `Logs`.
-8. Pilih berkas log yang dibutuhkan (tim layanan dukungan kami akan memberitahukanmu berkas mana saja yang harus kamu ambil), dan lampirkan berkas ini pada tiket layanan dukungan atau postingan forum milikmu.
+8. Pilih berkas log yang dibutuhkan (tim layanan dukungan kami akan memberitahukanmu berkas mana saja yang harus kamu ambil), dan lampirkan berkas ini pada tiket layanan dukungan atau postingan forum kamu.
 
 ### Event Viewer {id=event-viewer}
 
@@ -61,13 +61,15 @@ Pada saat osu! mengalami crash, terkadang osu! tidak memiliki cukup waktu untuk 
 Apabila anggota tim layanan dukungan kami memintamu untuk memberikan berkas log di Event Viewer, berikut adalah langkah-langkahnya:
 
 1. Setelah osu! mengalami crash, tekan `Win` + `R` untuk membuka kotak dialog Run.
-2. Pada kolom pencarian yang tertera, ketik `eventvwr` dan tekan `Enter`. Hal ini akan membuka Event Viewer.
+2. Pada kotak pencarian yang tertera, ketik `eventvwr` dan tekan `Enter`. Hal ini akan membuka Event Viewer.
 3. Pada Event Viewer, tuju sisi kiri layar dan klik `Windows Logs` dan lalu `Application`.
-4. Klik `Filter current log` yang ada pada sisi kanan layar.
-5. Pada jendela filter yang terbuka, pastikan pilihan `Error` telah tercentang dan klik `OK`.
-6. Tekan `Ctrl` + `F` dan ketik `osu!` pada kolom pencarian yang tertera. Event Viewer akan mulai mencari berkas rekaman crash pertama yang berasal dari osu!.
-7. Tuju tab `Details` dan bentangkan panel `System` dan `Event Data` dengan mengeklik masing-masing panel.
-8. Salin teks yang muncul dan tempelkan data ini pada tiket layanan dukungan atau postingan forum yang kamu buat.
+4. Pada sisi kanan layar, klik `Filter current log`.
+5. Pada jendela filter yang terbuka, pastikan pilihan `Error` sudah tercentang dan klik `OK`.
+6. Klik bagian tengah jendela Event Viewer dan tekan `Ctrl` + `F` untuk membuka kotak pencarian.
+7. Ketik `osu!` pada kotak pencarian ini dan tekan `Enter`. Event Viewer akan mencari berkas rekaman crash pertama yang berasal dari osu! 
+8. Tutup kotak pencarian ini.
+9. Tuju tab `Details` dan bentangkan panel `System` dan `Event Data` dengan mengeklik masing-masing panel.
+10. Salin teks yang muncul dan tempelkan data ini pada tiket layanan dukungan atau postingan forum kamu.
 
 ### Frame Time Graph {id=frame-time-graph}
 
