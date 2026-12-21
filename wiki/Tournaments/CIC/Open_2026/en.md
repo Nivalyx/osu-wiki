@@ -8,7 +8,7 @@ tags:
 
 ![Catch Indonesia Cup Open 2026 banner](img/banner_new.png)
 
-The **Catch Indonesia Cup Open 2026** (***CICO 2026***) is a double-elimination 1v1 osu!catch tournament hosted by ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422), ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422), ::{ flag=ID }:: [Madoka Ayukawa](https://osu.ppy.sh/users/1595221), ::{ flag=ID }:: [Zvenx](https://osu.ppy.sh/users/14613788), and ::{ flag=ID }:: [Constantine](https://osu.ppy.sh/users/3221898). Despite its name, the tournament is open to all osu!catch players from the around the world regardless of geographical location. It is the fourteenth iteration of the Catch the Beat Indonesia Cup, as well as the fourth one to be held under the "Open" format.
+The **Catch Indonesia Cup Open 2026** (***CICO 2026***) was a double-elimination 1v1 osu!catch tournament hosted by ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422), ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422), ::{ flag=ID }:: [Madoka Ayukawa](https://osu.ppy.sh/users/1595221), ::{ flag=ID }:: [Zvenx](https://osu.ppy.sh/users/14613788), and ::{ flag=ID }:: [Constantine](https://osu.ppy.sh/users/3221898). Despite its name, the tournament was open to all osu!catch players from the around the world regardless of geographical location. It was the fourteenth iteration of the Catch the Beat Indonesia Cup, as well as the fourth one to be held under the "Open" format.
 
 ## Tournament schedule
 
@@ -28,7 +28,7 @@ The **Catch Indonesia Cup Open 2026** (***CICO 2026***) is a double-elimination 
 
 ## Prizes
 
-The Catch Indonesia Cup Open 2026 offers an initial prize pool of $50 as generously donated by ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422) and ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422). This prize pool are to be increased from community donations through [Ko-Fi](https://ko-fi.com/oci).
+The Catch Indonesia Cup Open 2026 offered an initial prize pool of $50 as generously donated by ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422) and ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422). This prize pool were further increased from community donations through [Ko-Fi](https://ko-fi.com/oci).
 
 | Placing | Prize(s) |
 | :-: | :-- |
@@ -38,7 +38,7 @@ The Catch Indonesia Cup Open 2026 offers an initial prize pool of $50 as generou
 
 ## Organisation
 
-The Catch Indonesia Cup Open 2026 is run by various osu! community members from Indonesia and beyond.
+The Catch Indonesia Cup Open 2026 was run by various osu! community members from Indonesia and beyond.
 
 | Position | Member(s) |
 | :-- | :-- |
@@ -52,7 +52,7 @@ The Catch Indonesia Cup Open 2026 is run by various osu! community members from 
 | Referee | ::{ flag=ID }:: [Azel69](https://osu.ppy.sh/users/35659235), ::{ flag=PH }:: [MapleSyrup12](https://osu.ppy.sh/users/34222047), ::{ flag=VN }:: [Beegamer](https://osu.ppy.sh/users/14827521), ::{ flag=IN }:: [Pilot\_BFFRI](https://osu.ppy.sh/users/27266540), ::{ flag=KR }:: [Discord](https://osu.ppy.sh/users/16194858), ::{ flag=DE }:: [Ginikari](https://osu.ppy.sh/users/6083491), ::{ flag=US }:: [Blushing](https://osu.ppy.sh/users/5927823), ::{ flag=US }:: [Senkon](https://osu.ppy.sh/users/23313862), ::{ flag=BR }:: [\[MG\] ExRoiBoi](https://osu.ppy.sh/users/25147371) |
 | Design advisor | ::{ flag=MY }:: [mochasan\_](https://osu.ppy.sh/users/23804364), ::{ flag=PH }:: [Creameries](https://osu.ppy.sh/users/23804364), ::{ flag=ID }:: [Niva](https://osu.ppy.sh/users/197805), MM [(↗)](https://twitter.com/_MMetc_) |
 | Graphic designer | ::{ flag=ID }:: [Niva](https://osu.ppy.sh/users/197805), ::{ flag=ID }:: [Zavier](https://osu.ppy.sh/users/11379592), ::{ flag=ID }:: [smsrdzc](https://osu.ppy.sh/users/38505034), ::{ flag=ID }:: [CubeixID200](https://osu.ppy.sh/users/10678919), ::{ flag=IN }:: [rrex](https://osu.ppy.sh/users/16827064), ::{ flag=CA }:: [Aquatic\_3](https://osu.ppy.sh/users/22711091), ::{ flag=ID }:: Autezz [(↗)](https://vgen.co/autezz), MM [(↗)](https://twitter.com/_MMetc_) |
-| Illustrator | ::{ flag=ID }:: [Dreamxiety](https://osu.ppy.sh/users/13103233), ::{ flag=ID }:: [Rezukitazu](https://osu.ppy.sh/users/2499880), ::{ flag=SG }:: [Hecatia](https://osu.ppy.sh/users/8244635), ::{ flag=TH }:: [cyberangel](https://osu.ppy.sh/users/34333513), ::{ flag=ID }:: [Blue Star Lotus](https://osu.ppy.sh/users/11310625), ::{ flag=GB }:: [pericrayola](https://osu.ppy.sh/users/31184671), ::{ flag=ID }:: Minato [(↗)](https://twitter.com/minato28507), ::{ flag=ID }:: Reminisensi [(↗)](https://twitter.com/Reminisensi_), ::{ flag=ID }:: Ueha10 [(↗)](https://twitter.com/Ueha10), ::{ flag=ID }:: EnZore [(↗)](https://twitter.com/enzore_), ::{ flag=VN }:: Utopia [(↗)](https://twitter.com/_Utopia_Hope), ryn [(↗)](https://twitter.com/crynexiaorou11) |
+| Illustrator | ::{ flag=ID }:: [Dreamxiety](https://osu.ppy.sh/users/13103233), ::{ flag=ID }:: [Rezukitazu](https://osu.ppy.sh/users/2499880), ::{ flag=SG }:: [Hecatia](https://osu.ppy.sh/users/8244635), ::{ flag=TH }:: [cyberangel](https://osu.ppy.sh/users/34333513), ::{ flag=GE }:: [Blue Star Lotus](https://osu.ppy.sh/users/11310625), ::{ flag=GB }:: [pericrayola](https://osu.ppy.sh/users/31184671), ::{ flag=ID }:: Minato [(↗)](https://twitter.com/minato28507), ::{ flag=ID }:: Reminisensi [(↗)](https://twitter.com/Reminisensi_), ::{ flag=ID }:: Ueha10 [(↗)](https://twitter.com/Ueha10), ::{ flag=ID }:: EnZore [(↗)](https://twitter.com/enzore_), ::{ flag=VN }:: Utopia [(↗)](https://twitter.com/_Utopia_Hope), ryn [(↗)](https://twitter.com/crynexiaorou11) |
 | Music advisor | ::{ flag=ID }:: whoisalby [(↗)](https://twitter.com/whoisalby) |
 | Musician | ::{ flag=ID }:: sheirara [(↗)](https://twitter.com/sheirara), ::{ flag=ID }:: Xinely [(↗)](https://twitter.com/Xinely39), ::{ flag=ID }:: XADA音楽 [(↗)](https://soundcloud.com/muhammad-calvin-338317722), ::{ flag=ID }:: ArXe [(↗)](https://arxe.bandcamp.com/), ::{ flag=ID }:: ZxNX [(↗)](https://twitter.com/NxTunes), ::{ flag=ID }:: Autezz [(↗)](https://vgen.co/autezz), ::{ flag=SG }:: Krasper2 [(↗)](https://soundcloud.com/krasper2), ::{ flag=MY }:: Coconami [(↗)](https://twitter.com/coconamidonjon), ::{ flag=PH }:: 1zm8 [(↗)](https://twitter.com/1zanaman), ::{ flag=VN }:: Azure [(↗)](https://soundcloud.com/azure_s_0513_20861911), ::{ flag=VN }:: Lames [(↗)](https://twitter.com/IchirouKokubo), ::{ flag=TH }:: Frateloz [(↗)](https://twitter.com/frateloz0), ::{ flag=ES }:: Primbe [(↗)](https://soundcloud.com/primbe), ::{ flag=US }:: ByStarStruck [(↗)](https://twitter.com/PBystarstruck), ::{ flag=US }:: Attoclef [(↗)](https://twitter.com/attoclef), ::{ flag=US }:: Cubey [(↗)](https://twitter.com/CubeyThePenguin), trailmix37 [(↗)](https://twitter.com/trailmix37) |
 | Statistician | ::{ flag=SG }:: [lovemathboy](https://osu.ppy.sh/users/4220829), ::{ flag=PH }:: [MapleSyrup12](https://osu.ppy.sh/users/34222047) |
