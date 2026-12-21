@@ -24,7 +24,7 @@ The **Catch Indonesia Cup Open 2026** (***CICO 2026***) was a double-elimination
 | *Break* | 2026-11-23/2026-11-29 |
 | Finals (week 1) | 2026-11-30/2026-12-06 |
 | *Break* | 2026-12-07/2026-12-13 |
-| Finals (week 2) | 2026-12-14/2026-12-21 |
+| Finals (week 2) | 2026-12-14/2026-12-20 |
 
 ## Prizes
 
@@ -145,7 +145,7 @@ This competition has come to an end and resulted in the following podium:
   4. [FictionJunction - synchronicity (Madoka Ayukawa) \[Bittersweet\]](https://osu.ppy.sh/beatmapsets/2670444#fruits/6058516)
 - Free Mod
   1. [celtix - Baryogenesis (Vaqu) \[Ethereal Sublimation\]](https://osu.ppy.sh/beatmapsets/2401778#fruits/5208269)
-  2. [Krasper2 - precipitation (Dika312) \[unpredict\]](https://osu.ppy.sh/beatmapsets/2670452#fruits/6058533)
+  2. [Krasper2 - precipitation (dika312) \[unpredict\]](https://osu.ppy.sh/beatmapsets/2670452#fruits/6058533)
 - Tiebreaker
   1. **[ZxNX & takehirotei feat. sheirara - Requiem (-Ken) \[Final Testament\]](https://osu.ppy.sh/beatmapsets/2670482#fruits/6058669)**
 
