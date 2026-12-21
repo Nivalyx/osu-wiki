@@ -127,7 +127,7 @@ This competition has come to an end and resulted in the following podium:
 - No Mod
   1. [Fleshgod Apocalypse - The Fool (SspoksS) \[My Imprisonment\]](https://osu.ppy.sh/beatmapsets/2583863#fruits/6058470)
   2. [BilliumMoto - life flashes before weeb eyes (Sololiquy) \[Deluge+\]](https://osu.ppy.sh/beatmapsets/2670549#fruits/6058939)
-  3. [Coconami - e\_6 i\_1 all is ref is bell is none (Cruwev) \[cruw & Dika's ringing belfry\]](https://osu.ppy.sh/beatmapsets/2670488#fruits/6058752)
+  3. [Coconami - e\_6 i\_1 all is ref is bell is none (Cruwev) \[cruw & dika's ringing belfry\]](https://osu.ppy.sh/beatmapsets/2670488#fruits/6058752)
   4. [Azusa Tadokoro - 1HOPE SNIPER (Zvenx) \[Jumpshoot\]](https://osu.ppy.sh/beatmapsets/2670451#fruits/6058532)
   5. [WangleLine - FULL MOON (Bunnrei) \[CATHARSIS\]](https://osu.ppy.sh/beatmapsets/2670595#fruits/6059142)
 - Hidden
