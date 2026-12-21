@@ -306,6 +306,14 @@ This competition has come to an end and resulted in the following podium:
 
 ## Match results
 
+### Finals (week 2)
+
+Saturday, 19 December 2026:
+
+| Bracket | Player 1 |  |  | Player 2 | Match link |
+| :-: | --: | :-: | :-: | :-- | :-- |
+| Lower | **[SirGonzaxz](https://osu.ppy.sh/users/17309439)** ::{ flag=AR }:: | **7** | 3 | ::{ flag=PE }:: [Boltico](https://osu.ppy.sh/users/5297904) | [#1](https://osu.ppy.sh/community/matches/122323136)  |
+
 ### Finals (week 1)
 
 Saturday, 5 December 2026:
