@@ -108,11 +108,21 @@ The complete list of player registrations can be found [here](https://wybin.xyz/
 | 31 | ::{ flag=FI }:: [ES Jonne](https://osu.ppy.sh/users/7024526) | 7.839 |
 | 32 | ::{ flag=NZ }:: [Cipse](https://osu.ppy.sh/users/7928880) | 7.811 |
 
+## Podium
+
+This competition has come to an end and resulted in the following podium:
+
+| Placing | Player |
+| :-: | :-- |
+| ![Gold crown](/wiki/shared/crown-gold.png "1st place") | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/12147277) |
+| ![Silver crown](/wiki/shared/crown-silver.png "2nd place") | ::{ flag=AR }:: [SirGonzaxz](https://osu.ppy.sh/users/17309439) |
+| ![Bronze crown](/wiki/shared/crown-bronze.png "3rd place") | ::{ flag=PE }:: [Boltico](https://osu.ppy.sh/users/5297904) |
+
 ## Mappools
 
 ### Finals (week 2)
 
-**[Download the mappack here! (218 MB)](https://drive.google.com/file/d/1gMtZsARvFPl9viD-FbrO84RQKcb9pr9p/view?usp=drivesdk)**
+**[Download the mappack here! (162 MB)](https://drive.google.com/file/d/1OdXSVKcuUbVgwopjrMkly5h3srKbfrN6/view?usp=drivesdk)**
 
 - No Mod
   1. [Fleshgod Apocalypse - The Fool (SspoksS) \[My Imprisonment\]](https://osu.ppy.sh/beatmapsets/2583863#fruits/6058470)
