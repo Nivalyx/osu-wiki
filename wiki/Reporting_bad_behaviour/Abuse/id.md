@@ -1,12 +1,10 @@
 ---
 no_native_review_since: 2f6e3d4239952f6ec0084111a5df129ad1840c05 Niva
-outdated_translation: true
-outdated_since: e7163973aa4c854dcc0455e3f696b608bf0852f7
 ---
 
 # Melaporkan tindak pelecehan
 
-## Saya merasa dilecehkan, namun saya tidak yakin apakah saya harus melaporkannya atau tidak
+## Saya merasa dilecehkan, tapi saya tidak yakin apakah saya harus melapor atau tidak {id=reportworthiness}
 
 Mohon laporkan.
 
@@ -18,11 +16,11 @@ Akun email penyalahgunaan kami hanya dapat diakses [peppy](https://osu.ppy.sh/us
 
 Segala sesuatunya yang kamu kirimkan ke [abuse@ppy.sh](mailto:abuse@ppy.sh) tidak akan pernah dibagikan dengan siapa pun juga kecuali peppy sendiri.
 
-## Seseorang membuat rayuan atau komentar seksual yang tidak sepantasnya terhadap saya!
+## Seseorang membuat rayuan atau komentar seksual yang tidak sepantasnya terhadap saya! {id=bad-remarks}
 
 Ikuti instruksi di bawah ini yang sesuai dengan lokasi tindak kejadian perkara yang kamu alami.
 
-### Dalam in-game chat
+### Dalam obrolan di dalam permainan {id=chat}
 
 Segera blokir pengguna tersebut dengan mengklik kanan nama pengguna mereka dan memilih `Abaikan Pengguna`.
 
@@ -32,7 +30,7 @@ Kamu juga dapat melaporkan pengguna tersebut dengan cara mengetik `!report <nama
 
 Apabila kamu merasa bahwa komentar/rayuan yang kamu terima sudah sangat tidak pantas atau kamu masih di bawah umur, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
 
-### Dalam postingan publik pada forum osu!
+### Dalam postingan publik di forum osu! {id=forums}
 
 [Laporkan postingan tersebut](/wiki/Reporting_bad_behaviour#forum) kepada [Global Moderation Team](/wiki/People/Global_Moderation_Team) (GMT) kami sesegera mungkin.
 
@@ -46,7 +44,13 @@ Salin tautan postingan yang bermasalah tersebut pada kolom *chat* yang muncul da
 
 Apabila postingan tersebut masih belum juga dihapus setelah sekian waktu, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
 
-### Dalam server Discord publik yang terkait dengan osu!
+### Anywhere else on the osu! website {id=other}
+
+Refer to the relevant section of the article [Reporting bad behaviour](/wiki/Reporting_bad_behaviour). If you are not sure how to report the inappropriate conduct in question, contact [a member of the Global Moderation Team](https://osu.ppy.sh/groups/4).
+
+If you feel like there is a pattern of inappropriate advances/remarks from a given user towards you, these remarks are highly inappropriate, or you are an underage user, please send an email to [abuse@ppy.sh](mailto:abuse@ppy.sh) containing as much information as possible.
+
+### Dalam server Discord publik yang terkait dengan osu! {id=discord}
 
 Segera blokir pengguna tersebut dengan mengeklik kanan nama pengguna mereka dan memilih `Block` pada menu *drop-down* yang muncul.
 
@@ -56,7 +60,7 @@ Apabila tindak pelecehan yang kamu alami terus berlanjut dan para administrator 
 
 Di samping itu, apabila kamu mengetahui nama akun osu! milik orang yang mengusikmu, mohon kirimkan email kepada kami pada alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya agar kasusmu dapat segera kami selidiki.
 
-### Dalam akun Twitter yang tertaut pada halaman profil pengguna
+### Dalam akun Twitter yang tertaut pada halaman profil pengguna {id=twitter}
 
 Klik tombol titik tiga yang terdapat pada pojok kanan atas tweet yang bermasalah dan klik `Laporkan Tweet`. Pastikan untuk membaca dan mengikuti petunjuk yang ada secara seksama pada saat kamu melapor. Untuk informasi lebih lanjut seputar proses ini, kamu dapat merujuk pada [panduan Twitter seputar cara melaporkan perilaku yang bersifat menghina](https://help.twitter.com/id/safety-and-security/report-abusive-behavior).
 
@@ -66,7 +70,7 @@ Mohon diperhatikan bahwa pengguna yang diblokir akan dapat melihat bahwa kamu te
 
 Apabila tweet tersebut berasal dari akun Twitter yang tertaut pada halaman profil osu! (yang dapat kamu jumpai di bawah avatar dan tanggal bergabung, di samping ikon burung), mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan salinan atau tangkapan layar tweet yang bersangkutan beserta dengan segala informasi lainnya yang dapat kamu peroleh.
 
-## Salah seorang anggota tim sukarelawan (NAT, GMT) mendekati/berbicara/bertindak secara tidak senonoh terhadap saya!
+## Salah seorang anggota tim sukarelawan (NAT, GMT) mendekati/berbicara/bertindak tidak senonoh terhadap saya! {id=volunteer}
 
 Kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) **sesegera mungkin** dengan menyertakan informasi yang selengkap-lengkapnya. Hal ini meliputi tangkapan layar, *chat log*, dan bukti apa pun juga yang dapat kamu lampirkan melalui email.
 
@@ -74,13 +78,17 @@ Apabila kamu ingin melampirkan sesuatu yang dapat membuatmu malu, mohon kosongka
 
 Kami akan menindaklanjuti laporanmu dengan segera.
 
-## Seseorang yang saya kenal dilecehkan oleh salah seorang anggota tim sukarelawan (NAT, GMT), namun mereka terlalu takut untuk angkat bicara!
+## Seseorang yang saya kenal dilecehkan oleh salah seorang anggota tim sukarelawan (NAT, GMT), namun mereka terlalu takut untuk angkat bicara! {id=friend-cannot-report}
 
 Kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan segala informasi dan bukti yang kamu ketahui.
 
 Apabila kamu tidak memiliki bukti apa pun kecuali desas-desus atau rumor yang kamu rasa perlu untuk ditindak lebih lanjut, jangan sungkan untuk tetap melapor kepada kami. Kami menanggapi segala keluhan seputar tindak pelecehan yang demikian dengan sungguh-sungguh dan akan memeriksa seluruh laporan yang masuk secara mendalam.
 
-## Email saya telah diabaikan!
+## I think I have acted inappropriately towards someone and want to admit it {id=own-misconduct}
+
+Send an email to [accounts@ppy.sh](mailto:accounts@ppy.sh) detailing any of your behaviour that you think may have been inappropriate. Include as many screenshots and chat logs as you can, and try to explain the context for why the behaviour may have been inappropriate if it is not immediately obvious.
+
+## Email saya diabaikan! {id=ignored}
 
 Apabila kamu belum menerima balasan atas emailmu setelah beberapa minggu, mohon kirim email baru untuk ditindaklanjuti.
 
