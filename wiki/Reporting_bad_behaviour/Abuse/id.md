@@ -40,7 +40,7 @@ Apabila kamu merasa bahwa komentar/rayuan yang kamu terima sudah sangat tidak pa
 
 [Laporkan postingan ini](/wiki/Reporting_bad_behaviour#forum) kepada [Global Moderation Team](/wiki/People/Global_Moderation_Team) (GMT) kami sesegera mungkin.
 
-Untuk melapor, klik tompol `Laporkan postingan` yang ada pada pojok kanan atas postingan forum yang bersangkutan.
+Untuk melapor, klik tompol `Laporkan postingan` yang ada pada pojok kanan atas postingan forum ini.
 
 Sebagai alternatifnya, klik nama pengguna salah satu GMT yang tertera pada halaman di atas. Hal ini akan membawamu ke profil mereka masing-masing. Apabila kamu tidak yakin kepada siapa kamu harus melapor, kamu dapat [langsung menghubungi pengguna ini](https://osu.ppy.sh/users/5999631).
 
