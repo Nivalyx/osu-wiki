@@ -20,7 +20,7 @@ There is no "statute of limitations" for abuse on osu! — do not hesitate to re
 
 ## Seseorang membuat rayuan atau komentar seksual yang tidak sepantasnya terhadap saya! {id=bad-remarks}
 
-Ikuti instruksi di bawah ini yang sesuai dengan lokasi tindak kejadian perkara yang kamu alami.
+Ikuti petunjuk yang sesuai dengan lokasi tindak kejadian perkara yang kamu alami di bawah ini untuk mengetahui apa yang harus kamu lakukan.
 
 ### Dalam obrolan permainan {id=chat}
 
