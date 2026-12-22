@@ -36,7 +36,7 @@ Kamu juga disarankan untuk segera melaporkan pengguna ini dengan mengeklik tombo
 
 Apabila kamu merasa bahwa komentar/rayuan yang kamu terima sudah sangat tidak pantas atau kamu masih di bawah umur, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
 
-### Dalam postingan publik di forum osu! {id=forums}
+### Dalam postingan publik pada forum osu! {id=forums}
 
 [Laporkan postingan tersebut](/wiki/Reporting_bad_behaviour#forum) kepada [Global Moderation Team](/wiki/People/Global_Moderation_Team) (GMT) kami sesegera mungkin.
 
