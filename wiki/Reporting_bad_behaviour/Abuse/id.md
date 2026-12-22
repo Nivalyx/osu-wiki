@@ -22,13 +22,13 @@ There is no "statute of limitations" for abuse on osu! — do not hesitate to re
 
 Ikuti instruksi di bawah ini yang sesuai dengan lokasi tindak kejadian perkara yang kamu alami.
 
-### Dalam obrolan di dalam permainan {id=chat}
+### Dalam obrolan permainan {id=chat}
 
 ::: alert-note
 **Lihat juga:** [Melaporkan perilaku yang tidak pantas § Obrolan permainan](/wiki/Reporting_bad_behaviour#in-game-chat)
 :::
 
-Segera blokir pengguna tersebut dengan mengklik kanan nama pengguna mereka dan memilih `Abaikan Pengguna`.
+Segera blokir pengguna ini dengan mengklik kanan nama pengguna mereka dan memilih `Abaikan Pengguna`.
 
 Kamu juga disarankan untuk segera melaporkan pengguna tersebut dengan mengklik tombol `Laporkan Pengguna` dan mengisi formulir yang tertera.
 
