@@ -16,7 +16,7 @@ Akun email penyalahgunaan kami hanya bisa diakses oleh [peppy](https://osu.ppy.s
 
 Segala sesuatu yang kamu kirim ke [abuse@ppy.sh](mailto:abuse@ppy.sh) tidak akan pernah dibagikan dengan siapa pun juga kecuali peppy sendiri.
 
-osu! tidak memiliki "batas waktu gugatan" untuk tindak pelecehan — jangan pernah merasa sungkan untuk melaporkan sesuatu hanya karena hal ini sudah lama terjadi.
+osu! tidak memiliki "batas waktu gugatan" untuk tindak pelecehan — jangan pernah sungkan untuk melaporkan sesuatu hanya karena hal ini sudah lama terjadi.
 
 ## Seseorang membuat rayuan atau komentar seksual yang tidak sepantasnya terhadap saya! {id=bad-remarks}
 
