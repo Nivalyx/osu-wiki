@@ -8,7 +8,7 @@ no_native_review_since: 2f6e3d4239952f6ec0084111a5df129ad1840c05 Niva
 
 Mohon laporkan.
 
-Apabila kamu merasa tidak nyaman sampai-sampai kamu harus merujuk pada artikel ini, mohon segera hubungi kami di [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan rincian yang selengkap-lengkapnya seputar apa yang kamu alami.
+Apabila kamu merasa tidak nyaman sampai-sampai kamu harus merujuk pada artikel ini, mohon segera hubungi kami di [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan rincian yang selengkap-lengkapnya.
 
 Kami tidak membenarkan segala bentuk tindakan atau rayuan seksual yang tidak diinginkan di dalam komunitas kami.
 
