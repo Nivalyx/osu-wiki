@@ -22,6 +22,10 @@ Ikuti instruksi di bawah ini yang sesuai dengan lokasi tindak kejadian perkara y
 
 ### Dalam obrolan di dalam permainan {id=chat}
 
+::: alert-note
+**Lihat juga:** [Melaporkan perilaku yang tidak pantas § Obrolan permainan](/wiki/Reporting_bad_behaviour#in-game-chat)
+:::
+
 Segera blokir pengguna tersebut dengan mengklik kanan nama pengguna mereka dan memilih `Abaikan Pengguna`.
 
 Kamu juga disarankan untuk segera melaporkan pengguna tersebut dengan mengklik tombol `Laporkan Pengguna` dan mengisi formulir yang tertera.
@@ -88,8 +92,8 @@ Apabila kamu tidak memiliki bukti apa pun kecuali desas-desus atau rumor yang ka
 
 Send an email to [accounts@ppy.sh](mailto:accounts@ppy.sh) detailing any of your behaviour that you think may have been inappropriate. Include as many screenshots and chat logs as you can, and try to explain the context for why the behaviour may have been inappropriate if it is not immediately obvious.
 
-## Email saya diabaikan! {id=ignored}
+## Email saya sudah diabaikan! {id=ignored}
 
 Apabila kamu belum menerima balasan atas emailmu setelah beberapa minggu, mohon kirim email baru untuk ditindaklanjuti.
 
-Email tersebut kemungkinan hilang di suatu tempat karena satu dan lain hal, namun kami masih tetap ingin menyelidiki laporanmu.
+Email ini kemungkinan hilang di suatu tempat karena satu dan lain hal, namun kami masih tetap ingin menyelidiki laporanmu.
