@@ -50,7 +50,7 @@ Salin tautan postingan yang bermasalah tersebut pada kolom *chat* yang muncul da
 
 Apabila postingan tersebut masih belum juga dihapus setelah sekian waktu, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
 
-### Anywhere else on the osu! website {id=other}
+### Dalam tempat lainnya di situs osu! {id=other}
 
 Refer to the relevant section of the article [Reporting bad behaviour](/wiki/Reporting_bad_behaviour). If you are not sure how to report the inappropriate conduct in question, contact [a member of the Global Moderation Team](https://osu.ppy.sh/groups/4).
 
