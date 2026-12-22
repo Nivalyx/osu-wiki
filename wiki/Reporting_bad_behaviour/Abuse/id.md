@@ -12,9 +12,11 @@ Apabila kamu merasa tidak nyaman sampai-sampai kamu harus merujuk pada artikel i
 
 Kami tidak membenarkan segala bentuk tindakan atau rayuan seksual yang tidak diinginkan di dalam komunitas kami.
 
-Akun email penyalahgunaan kami hanya dapat diakses [peppy](https://osu.ppy.sh/users/2) (selaku pembuat osu!).
+Akun email penyalahgunaan kami hanya bisa diakses oleh [peppy](https://osu.ppy.sh/users/2) (selaku pembuat dari permainan ini).
 
 Segala sesuatunya yang kamu kirimkan ke [abuse@ppy.sh](mailto:abuse@ppy.sh) tidak akan pernah dibagikan dengan siapa pun juga kecuali peppy sendiri.
+
+There is no "statute of limitations" for abuse on osu! — do not hesitate to report something because of how long ago it happened.
 
 ## Seseorang membuat rayuan atau komentar seksual yang tidak sepantasnya terhadap saya! {id=bad-remarks}
 
