@@ -30,7 +30,7 @@ Ikuti petunjuk yang sesuai dengan lokasi tindak kejadian yang kamu alami di bawa
 
 Segera blokir pengguna ini dengan mengeklik kanan atau menahan nama pengguna mereka dan memilih `Abaikan Pengguna` di osu!(stable) atau `Blokir` di osu!(lazer).
 
-Kamu juga disarankan untuk segera melaporkan pengguna tersebut dengan mengklik tombol `Laporkan Pengguna` dan mengisi formulir yang tertera.
+Kamu juga disarankan untuk segera melaporkan pengguna ini dengan mengeklik tombol `Laporkan Pengguna` dan mengisi kolom-kolom yang tertera.
 
 Kamu juga dapat melaporkan pengguna tersebut dengan cara mengetik `!report <nama pengguna> <permasalahan>`, di mana `<nama pengguna>` merupakan nama pengguna yang berulah dan `<permasalahan>` merupakan penjelasan singkat seputar masalah yang bersangkutan. Apabila nama pengguna yang akan kamu laporkan mengandung spasi, ganti seluruh spasi ini dengan garis bawah (`_`).
 
