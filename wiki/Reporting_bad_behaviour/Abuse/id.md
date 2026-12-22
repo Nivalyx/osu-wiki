@@ -14,7 +14,7 @@ Kami tidak membenarkan segala bentuk tindakan atau rayuan seksual yang tidak dii
 
 Akun email penyalahgunaan kami hanya bisa diakses oleh [peppy](https://osu.ppy.sh/users/2) (selaku pembuat dari permainan ini).
 
-Segala sesuatu yang kamu kirim ke [abuse@ppy.sh](mailto:abuse@ppy.sh) tidak akan pernah dibagikan dengan siapa pun juga kecuali peppy sendiri.
+Segala sesuatu yang kamu kirimkan ke [abuse@ppy.sh](mailto:abuse@ppy.sh) tidak akan pernah dibagikan dengan siapa pun juga kecuali peppy sendiri.
 
 osu! tidak memiliki "batas waktu gugatan" untuk tindak pelecehan — jangan pernah sungkan untuk melaporkan sesuatu hanya karena hal ini sudah lama terjadi.
 
