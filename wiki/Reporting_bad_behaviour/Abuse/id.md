@@ -32,7 +32,7 @@ Segera blokir pengguna ini dengan mengeklik kanan atau menahan nama pengguna mer
 
 Kamu juga disarankan untuk segera melaporkan pengguna ini dengan mengeklik tombol `Laporkan Pengguna` dan mengisi kolom-kolom yang tertera.
 
-Kamu juga dapat melaporkan pengguna tersebut dengan cara mengetik `!report <nama pengguna> <permasalahan>`, di mana `<nama pengguna>` merupakan nama pengguna yang berulah dan `<permasalahan>` merupakan penjelasan singkat seputar masalah yang bersangkutan. Apabila nama pengguna yang akan kamu laporkan mengandung spasi, ganti seluruh spasi ini dengan garis bawah (`_`).
+**Kecuali kamu berada di osu!(lazer)**, kamu juga bisa melaporkan pengguna ini dengan cara mengetik `!report <nama pengguna> <permasalahan>`, di mana `<nama pengguna>` merupakan nama pengguna yang berulah dan `<permasalahan>` merupakan penjelasan singkat seputar masalah yang bersangkutan. Apabila nama pengguna yang akan kamu laporkan mengandung spasi, ganti seluruh spasi ini dengan garis bawah (`_`).
 
 Apabila kamu merasa bahwa komentar/rayuan yang kamu terima sudah sangat tidak pantas atau kamu masih di bawah umur, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
 
