@@ -38,7 +38,7 @@ Apabila kamu merasa bahwa komentar/rayuan yang kamu terima sudah sangat tidak pa
 
 ### Dalam postingan publik pada forum osu! {id=forums}
 
-[Laporkan postingan tersebut](/wiki/Reporting_bad_behaviour#forum) kepada [Global Moderation Team](/wiki/People/Global_Moderation_Team) (GMT) kami sesegera mungkin.
+[Laporkan postingan ini](/wiki/Reporting_bad_behaviour#forum) kepada [Global Moderation Team](/wiki/People/Global_Moderation_Team) (GMT) kami sesegera mungkin.
 
 Untuk melapor, klik tompol `Laporkan postingan` yang terdapat pada pojok kanan atas postingan forum yang bersangkutan.
 
