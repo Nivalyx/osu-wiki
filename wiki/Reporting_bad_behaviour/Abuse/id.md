@@ -48,7 +48,7 @@ Apabila sudah, klik tombol amplop yang berada tepat di bawah bendera negara mere
 
 Salin tautan postingan yang bermasalah tersebut pada kolom *chat* yang muncul dan ceritakan apa yang terjadi kepada anggota GMT yang bersangkutan. Mereka akan menghapus postingan tersebut untukmu sesegera mungkin.
 
-Apabila postingan ini masih juga belum dihapus setelah sekian waktu, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
+Apabila postingan ini masih juga belum dihapus setelah jangka waktu yang wajar, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
 
 ### Dalam tempat lainnya di situs osu! {id=other}
 
