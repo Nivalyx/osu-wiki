@@ -32,9 +32,9 @@ Segera blokir pengguna ini dengan mengeklik kanan atau menahan nama pengguna mer
 
 Kamu juga disarankan untuk segera melaporkan pengguna ini dengan mengeklik tombol `Laporkan Pengguna` dan mengisi kolom-kolom yang tertera.
 
-**Kecuali kamu berada di osu!(lazer)**, kamu juga bisa melaporkan pengguna ini dengan mengetik `!report <nama pengguna> <permasalahan>`, di mana `<nama pengguna>` adalah nama pengguna yang mengusikmu dan `<permasalahan>` adalah penjelasan singkat seputar masalah yang ada. Apabila nama pengguna ini mengandung spasi, ubah semua spasi ini dengan garis bawah (`_`).
+**Kecuali kamu berada di osu!(lazer)**, kamu juga bisa melaporkan pengguna ini dengan mengetik `!report <nama pengguna> <permasalahan>`, di mana `<nama pengguna>` adalah nama pengguna yang mengusikmu dan `<permasalahan>` adalah penjelasan singkat seputar masalah yang kamu alami. Apabila nama pengguna ini mengandung spasi, ubah semua spasi ini dengan garis bawah (`_`).
 
-Apabila kamu merasa bahwa komentar/rayuan yang kamu terima sudah sangat tidak pantas atau kamu masih di bawah umur, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
+Apabila kamu merasa bahwa komentar/rayuan yang kamu terima sudah sangat tidak pantas, ini bukan pertama kalinya pengguna ini berkomentar tidak pantas terhadapmu, atau kamu masih di bawah umur, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
 
 ### Dalam postingan publik pada forum osu! {id=forums}
 
