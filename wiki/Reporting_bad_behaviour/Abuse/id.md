@@ -18,6 +18,8 @@ Segala sesuatu yang kamu kirim ke [abuse@ppy.sh](mailto:abuse@ppy.sh) tidak akan
 
 There is no "statute of limitations" for abuse on osu! — do not hesitate to report something because of how long ago it happened.
 
+osu! tidak memiliki untuk tindak pelecehan — jangan pernah merasa sungkan untuk melaporkan sesuatu hanya karena hal ini sudah lama terjadi.
+
 ## Seseorang membuat rayuan atau komentar seksual yang tidak sepantasnya terhadap saya! {id=bad-remarks}
 
 Ikuti petunjuk yang sesuai dengan lokasi tindak kejadian yang kamu alami di bawah ini untuk mengetahui apa yang harus kamu lakukan.
