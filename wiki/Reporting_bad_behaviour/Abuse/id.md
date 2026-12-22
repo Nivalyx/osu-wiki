@@ -28,7 +28,7 @@ Ikuti petunjuk yang sesuai dengan lokasi tindak kejadian yang kamu alami di bawa
 **Lihat juga:** [Melaporkan perilaku yang tidak pantas § Obrolan permainan](/wiki/Reporting_bad_behaviour#in-game-chat)
 :::
 
-Segera blokir pengguna ini dengan mengklik kanan nama pengguna mereka dan memilih `Abaikan Pengguna`.
+Segera blokir pengguna ini dengan mengeklik kanan atau menahan nama pengguna mereka dan memilih `Abaikan Pengguna` di osu!(stable) atau `Blokir` di osu!(lazer).
 
 Kamu juga disarankan untuk segera melaporkan pengguna tersebut dengan mengklik tombol `Laporkan Pengguna` dan mengisi formulir yang tertera.
 
