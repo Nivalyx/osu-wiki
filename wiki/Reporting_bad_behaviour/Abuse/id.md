@@ -76,7 +76,7 @@ Mohon diperhatikan bahwa pengguna yang diblokir akan dapat melihat bahwa kamu te
 
 Apabila tweet tersebut berasal dari akun Twitter yang tertaut pada halaman profil osu! (yang dapat kamu jumpai di bawah avatar dan tanggal bergabung, di samping ikon burung), mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan salinan atau tangkapan layar tweet yang bersangkutan beserta dengan segala informasi lainnya yang dapat kamu peroleh.
 
-## Salah seorang anggota tim sukarelawan (NAT, GMT) mendekati/berbicara/bertindak tidak senonoh terhadap saya! {id=volunteer}
+## Salah seorang anggota tim sukarelawan (NAT, GMT) mendekati/berbicara/bertindak tidak sepantasnya terhadap saya! {id=volunteer}
 
 Kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) **sesegera mungkin** dengan menyertakan informasi yang selengkap-lengkapnya. Hal ini meliputi tangkapan layar, *chat log*, dan bukti apa pun juga yang dapat kamu lampirkan melalui email.
 
