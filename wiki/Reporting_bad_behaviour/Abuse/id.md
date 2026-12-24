@@ -64,7 +64,7 @@ Setelahnya, segera hubungi para admin server dengan mengeklik nama yang ada di p
 
 Apabila tindak pelecehan ini terus berlanjut dan para admin server tidak kunjung melakukan sesuatu, [mohon beritahukan masalahmu kepada tim Trust & Safety Discord dengan mengisi formulir laporan ini](https://dis.gd/request).
 
-Apabila kamu tahu nama akun osu! milik orang yang mengusikmu, mohon kirimkan email kepada kami pada alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya agar kasusmu dapat segera kami selidiki.
+Apabila kamu tahu nama akun osu! milik orang yang mengusikmu, mohon kirimkan email kepada kami pada alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya, dan kasusmu akan diselidiki sesegera mungkin.
 
 ### Dalam akun Twitter yang tertaut pada halaman profil pengguna {id=twitter}
 
