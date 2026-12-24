@@ -19,7 +19,7 @@ tags:
 
 Informasi pada artikel ini hanya berlaku bagi produk-produk yang dibeli dari [osu!store](https://osu.ppy.sh/store/listing).
 
-## Saya perlu mengubah alamat saya! {id=alamat}
+## Saya perlu mengubah alamat saya! {id=address}
 
 Kirimkan email ke alamat [merch@ppy.sh](mailto:merch@ppy.sh) dengan menyertakan nomor pesananmu dan alamat yang benar.
 
@@ -37,7 +37,7 @@ Jangan sungkan untuk menghubungi [merch@ppy.sh](mailto:merch@ppy.sh) apabila kam
 
 ## Saya butuh bantuan dengan produk tertentu!
 
-### Keycap osu! {id=keycap-osu!}
+### oau!tablet {id=osu!tablet}
 
 [Keycap osu!](https://www.thekapco.com/products/osu-pippi-keycap-set) diproduksi dan dikirim oleh The KapCo, dan oleh karenanya kami menyarankan kamu untuk [langsung berbicara dengan layanan dukungan mereka](https://www.thekapco.com/pages/faqs) untuk masalah apa pun yang terkait dengan perangkat ini.
 
@@ -49,6 +49,6 @@ Tidak seperti sebagian besar produk osu! lainnya yang dikirimkan dari gudang kam
 
 Apabila produkmu memiliki masalah dalam bentuk apa pun, hubungi kami pada alamat email [merch@ppy.sh](mailto:merch@ppy.sh) dengan menyertakan nomor pesananmu dan penjelasan seputar masalahmu.
 
-## Tidak ada satu pun dari hal-hal ini yang berhubungan dengan masalah saya! {id=masalah-tidak-terliput}
+## Tidak ada satu pun dari hal-hal ini yang berhubungan dengan masalah saya! {id=none}
 
 Hubungi [merch@ppy.sh](mailto:merch@ppy.sh) dan kami akan berusaha untuk menyelesaikan masalahmu.
