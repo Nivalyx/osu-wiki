@@ -68,7 +68,7 @@ Apabila kamu tahu nama akun osu! milik orang yang mengusikmu, mohon kirimkan ema
 
 ### Pada akun Twitter yang tertaut di halaman profil pengguna {id=twitter}
 
-Klik tombol titik tiga yang terdapat pada pojok kanan atas tweet yang bermasalah dan klik `Laporkan Tweet`. Pastikan untuk membaca dan mengikuti petunjuk yang ada secara seksama pada saat kamu melapor. Kamu bisa membaca [panduan Twitter seputar cara melaporkan perilaku yang melecehkan](https://help.twitter.com/id/safety-and-security/report-abusive-behavior) untuk informasi lebih lanjut seputar proses ini.
+Klik tombol titik tiga yang terdapat pada pojok kanan atas tweet yang bermasalah dan klik `Laporkan Tweet`. Pastikan untuk membaca dan mengikuti arahan-arahan yang ada secara seksama pada saat kamu melapor. Kamu bisa membaca [panduan Twitter seputar cara melaporkan perilaku yang melecehkan](https://help.twitter.com/id/safety-and-security/report-abusive-behavior) untuk informasi lebih lanjut seputar proses ini.
 
 Setelah itu, blokir atau bisukan (mute) pengguna tersebut melalui tombol titik tiga yang sama. Kunjungi [panduan Twitter seputar cara memblokir akun](https://help.twitter.com/id/using-twitter/blocking-and-unblocking-accounts) untuk informasi lebih lanjut.
 
