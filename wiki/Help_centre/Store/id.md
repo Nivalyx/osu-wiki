@@ -21,9 +21,9 @@ Informasi pada artikel ini hanya berlaku bagi produk-produk yang dibeli dari [os
 
 ## Saya perlu mengubah alamat saya! {id=alamat}
 
-Kirimkan email ke alamat [merch@ppy.sh](mailto:merch@ppy.sh) dengan menyertakan nomor pesananmu dan alamat yang sesuai.
+Kirimkan email ke alamat [merch@ppy.sh](mailto:merch@ppy.sh) dengan menyertakan nomor pesananmu dan alamat yang benar.
 
-Apabila pesananmu belum dikirim, kami akan memperbarui alamat ini dan mengirimkan pesananmu ke lokasi yang baru. Apabila paketmu sudah dalam perjalanan, sayangnya tidak banyak yang bisa kami lakukan.
+Apabila pesananmu belum dikirim, kami akan memperbarui alamat ini dan mengirimkan pesananmu ke lokasi yang sesuai. Apabila paketmu sudah dalam perjalanan, sayangnya tidak banyak yang bisa kami lakukan.
 
 ## Produk saya masih belum sampai! {id=status}
 
