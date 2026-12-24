@@ -84,7 +84,7 @@ Apabila kamu ingin melampirkan sesuatu yang dapat membuatmu malu, mohon kosongka
 
 Kami akan menindaklanjuti laporanmu dengan segera.
 
-## Seseorang yang saya kenal dilecehkan oleh salah seorang anggota tim sukarelawan (NAT, GMT), namun mereka terlalu takut untuk angkat bicara! {id=friend-cannot-report}
+## Seseorang yang saya kenal dilecehkan oleh salah seorang anggota tim sukarelawan (NAT, GMT), tapi terlalu takut untuk angkat bicara! {id=friend-cannot-report}
 
 Kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan segala informasi dan bukti yang kamu ketahui.
 
