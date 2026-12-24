@@ -17,9 +17,9 @@ tags:
 **Catatan:** Untuk penyelesaian masalah produk-produk lawas, kunjungi: [Arsip toko](/wiki/Help_centre/Store/Store_archive)
 :::
 
-Informasi pada artikel ini hanya berlaku bagi produk yang dibeli dari [osu!store](https://osu.ppy.sh/store/listing).
+Informasi pada artikel ini hanya berlaku bagi produk-produk yang dibeli dari [osu!store](https://osu.ppy.sh/store/listing).
 
-## Saya perlu untuk mengubah alamat saya! {id=alamat}
+## Saya perlu mengubah alamat saya! {id=alamat}
 
 Kirimkan email ke alamat [merch@ppy.sh](mailto:merch@ppy.sh) dengan menyertakan nomor pesananmu dan alamat baru yang sesuai.
 
