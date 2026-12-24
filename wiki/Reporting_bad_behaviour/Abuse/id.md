@@ -62,7 +62,7 @@ Segera blokir pengguna ini dengan mengeklik kanan nama pengguna mereka dan memil
 
 Setelahnya, segera hubungi para administrator server yang nama-namanya dapat dijumpai pada bagian atas daftar pengguna dan laporkan apa yang terjadi kepada mereka. Apabila kamu tidak tahu siapa-siapa saja yang merupakan administrator server, temukan pengguna yang memiliki logo mahkota di samping namanya — pengguna ini merupakan pemilik server dan merupakan pihak yang paling bertanggung jawab atas apa-apa saja yang terjadi di dalam server mereka.
 
-Apabila tindak pelecehan ini terus berlanjut dan para administrator server tidak kunjung melakukan sesuatu, [mohon beritahukan masalahmu kepada tim Trust & Safety Discord melalui formulir ini](https://dis.gd/request).
+Apabila tindak pelecehan ini terus berlanjut dan para administrator server tidak kunjung melakukan sesuatu, [mohon beritahukan masalahmu kepada tim Trust & Safety Discord dengan mengisi formulir laporan ini](https://dis.gd/request).
 
 Di samping itu, apabila kamu mengetahui nama akun osu! milik orang yang mengusikmu, mohon kirimkan email kepada kami pada alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya agar kasusmu dapat segera kami selidiki.
 
