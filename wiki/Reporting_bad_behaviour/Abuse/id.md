@@ -18,7 +18,7 @@ Segala sesuatu yang kamu kirimkan ke [abuse@ppy.sh](mailto:abuse@ppy.sh) tidak a
 
 osu! tidak memiliki "batas waktu gugatan" untuk tindak pelecehan — jangan sungkan untuk melaporkan sesuatu hanya karena hal ini sudah lama terjadi.
 
-## Seseorang membuat rayuan atau komentar seksual yang tidak sepantasnya terhadap saya! {id=bad-remarks}
+## Seseorang membuat rayuan atau komentar seksual yang tidak pantas terhadap saya! {id=bad-remarks}
 
 Ikuti petunjuk yang sesuai dengan lokasi tindak kejadian yang kamu alami di bawah ini untuk mengetahui apa yang harus kamu lakukan.
 
@@ -76,7 +76,7 @@ Mohon diperhatikan bahwa pengguna yang diblokir akan dapat melihat bahwa kamu te
 
 Apabila tweet tersebut berasal dari akun Twitter yang tertaut pada halaman profil osu! (yang dapat kamu jumpai di bawah avatar dan tanggal bergabung, di samping ikon burung), mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan salinan atau tangkapan layar tweet yang bersangkutan beserta dengan segala informasi lainnya yang dapat kamu peroleh.
 
-## Salah seorang anggota tim sukarelawan (NAT, GMT) mendekati/berbicara/bertindak tidak sepantasnya terhadap saya! {id=volunteer}
+## Salah seorang anggota tim sukarelawan (NAT, GMT) mendekati/berbicara/bertindak tidak pantas terhadap saya! {id=volunteer}
 
 Kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) **sesegera mungkin** dengan menyertakan informasi yang selengkap-lengkapnya. Hal ini meliputi tangkapan layar, *chat log*, dan bukti apa pun juga yang dapat kamu lampirkan melalui email.
 
