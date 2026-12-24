@@ -40,13 +40,13 @@ Apabila kamu merasa bahwa komentar/rayuan yang kamu terima sudah sangat tidak pa
 
 [Laporkan postingan ini](/wiki/Reporting_bad_behaviour#forum) kepada [Global Moderation Team](/wiki/People/Global_Moderation_Team) (GMT) kami sesegera mungkin.
 
-Untuk melapor, klik tompol `Laporkan postingan` yang ada pada pojok kanan atas postingan forum ini.
+Untuk melapor, klik tombol `Laporkan postingan` yang ada pada pojok kanan atas postingan forum ini.
 
-Sebagai alternatifnya, klik nama pengguna salah satu GMT yang tertera pada halaman di atas. Hal ini akan membawamu ke profil mereka masing-masing. Apabila kamu tidak yakin kepada siapa kamu harus melapor, kamu dapat [langsung menghubungi pengguna ini](https://osu.ppy.sh/users/5999631).
+Apabila postingan ini masih belum dihapus setelah jangka waktu yang wajar, klik pada nama pengguna GMT mana pun yang ada pada halaman di atas. Hal ini akan membawa kamu ke halaman profil mereka masing-masing. Sebagai alternatif, kamu bisa langsung [mengunjungi tautan ini](https://osu.ppy.sh/users/5999631) dan mengeklik anggota GMT mana pun yang sedang online.
 
-Apabila sudah, klik tombol amplop yang berada tepat di bawah bendera negara mereka. Setelahnya, layar pesan obrolan pribadi (*private message*) akan terbuka.
+Apabila sudah, klik tombol amplop yang berada tepat di bawah bendera negara mereka. Setelahnya, layar pesan obrolan pribadi akan terbuka.
 
-Salin tautan postingan yang bermasalah tersebut pada kolom *chat* yang muncul dan ceritakan apa yang terjadi kepada anggota GMT yang bersangkutan. Mereka akan menghapus postingan tersebut untukmu sesegera mungkin.
+Salin tautan postingan yang bermasalah ini dan ceritakan sedikit seputar apa yang terjadi kepada anggota GMT yang bersangkutan. Mereka akan menghapus postingan ini untukmu sesegera mungkin.
 
 Apabila postingan ini masih juga belum dihapus setelah jangka waktu yang wajar, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
 
