@@ -60,11 +60,11 @@ Apabila kamu merasa bahwa komentar/rayuan yang kamu terima memiliki pola yang be
 
 Segera blokir pengguna ini dengan mengeklik kanan nama pengguna mereka dan memilih `Block` pada menu drop-down yang muncul. Mohon diperhatikan bahwa pengguna ini bisa saja akan sadar kalau kamu sudah memblokir mereka — apabila kamu khawatir bahwa hal ini hanya akan memperburuk masalahmu, kamu bisa memilih `Ignore` (Abaikan), yang tidak akan bisa disadari oleh pengguna ini. Rujuk [panduan Discord untuk mengabaikan pengguna](https://support.discord.com/hc/en-us/articles/28084948873623-How-to-Ignore-Users-on-Discord) untuk informasi lebih lanjut.
 
-Setelahnya, segera hubungi para administrator server dengan mengeklik nama yang ada di paling atas daftar pengguna dan laporkan apa yang terjadi kepada mereka. Apabila kamu tidak tahu siapa admin dari server ini, carilah pengguna yang memiliki logo mahkota di samping namanya — mereka adalah pemilik dari server ini dan merupakan pihak yang bertanggung jawab atas apa-apa saja yang terjadi di dalamnya.
+Setelahnya, segera hubungi para admin server dengan mengeklik nama yang ada di paling atas daftar pengguna dan laporkan apa yang terjadi kepada mereka. Apabila kamu tidak tahu siapa admin dari server ini, carilah pengguna yang memiliki logo mahkota di samping namanya — mereka adalah pemilik dari server ini dan merupakan pihak yang bertanggung jawab atas apa-apa saja yang terjadi di dalamnya.
 
-Apabila tindak pelecehan ini terus berlanjut dan para administrator server tidak kunjung melakukan sesuatu, [mohon beritahukan masalahmu kepada tim Trust & Safety Discord dengan mengisi formulir laporan ini](https://dis.gd/request).
+Apabila tindak pelecehan ini terus berlanjut dan para admin server tidak kunjung melakukan sesuatu, [mohon beritahukan masalahmu kepada tim Trust & Safety Discord dengan mengisi formulir laporan ini](https://dis.gd/request).
 
-Di samping itu, apabila kamu mengetahui nama akun osu! milik orang yang mengusikmu, mohon kirimkan email kepada kami pada alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya agar kasusmu dapat segera kami selidiki.
+Apabila kamu tahu nama akun osu! milik orang yang mengusikmu, mohon kirimkan email kepada kami pada alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya agar kasusmu dapat segera kami selidiki.
 
 ### Dalam akun Twitter yang tertaut pada halaman profil pengguna {id=twitter}
 
