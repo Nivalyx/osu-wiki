@@ -22,7 +22,7 @@ osu! tidak memiliki "batas waktu gugatan" untuk tindak pelecehan — jangan sung
 
 Ikuti petunjuk yang sesuai dengan lokasi tindak kejadian yang kamu alami di bawah ini untuk mengetahui apa yang harus kamu lakukan.
 
-### Dalam obrolan permainan {id=chat}
+### Pada obrolan di dalam permainan {id=chat}
 
 ::: alert-note
 **Lihat juga:** [Melaporkan perilaku yang tidak pantas § Obrolan permainan](/wiki/Reporting_bad_behaviour#in-game-chat)
@@ -36,7 +36,7 @@ Kamu juga disarankan untuk segera melaporkan pengguna ini dengan mengeklik tombo
 
 Apabila kamu merasa bahwa komentar/rayuan yang kamu terima sudah sangat tidak pantas, ini bukan kali pertama pengguna ini berkomentar tidak pantas terhadapmu, atau kamu masih di bawah umur, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
 
-### Dalam postingan publik pada forum osu! {id=forums}
+### Pada postingan publik di forum osu! {id=forums}
 
 [Laporkan postingan ini](/wiki/Reporting_bad_behaviour#forum) kepada [Global Moderation Team](/wiki/People/Global_Moderation_Team) (GMT) kami sesegera mungkin.
 
@@ -50,13 +50,15 @@ Salin tautan postingan yang bermasalah ini dan ceritakan sedikit seputar apa yan
 
 Apabila postingan ini masih juga belum dihapus setelah jangka waktu yang wajar, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
 
-### Dalam tempat lainnya di situs osu! {id=other}
+### Pada tempat lainnya di situs osu! {id=other}
 
 Rujuk bagian yang terkait pada artikel [Melaporkan perilaku yang tidak pantas](/wiki/Reporting_bad_behaviour). Apabila kamu tidak yakin bagaimana caranya untuk melaporkan tindakan ini, hubungi [salah satu anggota Global Moderation Team](https://osu.ppy.sh/groups/4).
 
 If you feel like there is a pattern of inappropriate advances/remarks from a given user towards you, these remarks are highly inappropriate, or you are an underage user, please send an email to [abuse@ppy.sh](mailto:abuse@ppy.sh) containing as much information as possible.
 
-### Dalam server Discord publik yang terkait dengan osu! {id=discord}
+Apabila kamu merasa bahwa komentar/rayuan yang kamu terima sudah sangat tidak pantas, ini bukan kali pertama pengguna ini berkomentar tidak pantas terhadapmu, atau kamu masih di bawah umur, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
+
+### Pada server Discord publik yang terkait dengan osu! {id=discord}
 
 Segera blokir pengguna tersebut dengan mengeklik kanan nama pengguna mereka dan memilih `Block` pada menu *drop-down* yang muncul.
 
