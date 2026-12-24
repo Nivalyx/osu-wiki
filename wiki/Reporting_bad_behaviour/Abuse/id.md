@@ -70,9 +70,9 @@ Apabila kamu tahu nama akun osu! milik orang yang mengusikmu, mohon kirimkan ema
 
 Klik tombol titik tiga yang terdapat pada pojok kanan atas tweet yang bermasalah dan klik `Laporkan Tweet`. Pastikan untuk membaca dan mengikuti petunjuk yang ada secara seksama pada saat kamu melapor. Kamu bisa membaca [panduan Twitter seputar cara melaporkan perilaku yang melecehkan](https://help.twitter.com/id/safety-and-security/report-abusive-behavior) untuk informasi lebih lanjut seputar proses ini.
 
-Setelah itu, blokir atau bisukan (mute) pengguna tersebut melalui tombol titik tiga yang sama. Rujuk [panduan Twitter seputar cara memblokir akun](https://help.twitter.com/id/using-twitter/blocking-and-unblocking-accounts) untuk informasi lebih lanjut.
+Setelah itu, blokir atau bisukan (mute) pengguna tersebut melalui tombol titik tiga yang sama (apabila kamu menggunakan situs web atau aplikasi seluler). Rujuk [panduan Twitter seputar cara memblokir akun](https://help.twitter.com/id/using-twitter/blocking-and-unblocking-accounts) untuk informasi lebih lanjut.
 
-Mohon diperhatikan bahwa pengguna yang diblokir akan dapat melihat bahwa kamu telah memblokir mereka apabila mereka mengecek halaman Twitter-mu. Apabila kamu khawatir pemblokiran ini hanya akan memperkeruh suasana, bisukan (*mute*) mereka. Hal ini akan menyembunyikan tweet mereka dari *timeline*-mu, namun mereka akan tetap dapat melihat dan mengomentari tweet yang kamu kirimkan.
+Mohon diperhatikan bahwa pengguna yang diblokir akan bisa melihat bahwa kamu sudah memblokir mereka apabila mereka mengecek profil Twitter-mu. Apabila kamu khawatir pemblokiran ini hanya akan memperburuk masalahmu, bisukan mereka. Hal ini akan menghilangkan tweet mereka dari linimasamu dan mencegah kamu untuk bisa melihat konten yang mereka kirim, namun mereka akan tetap bisa melihat dan mengomentari tweet yang kamu kirimkan.
 
 Apabila tweet tersebut berasal dari akun Twitter yang tertaut pada halaman profil osu! (yang dapat kamu jumpai di bawah avatar dan tanggal bergabung, di samping ikon burung), mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan salinan atau tangkapan layar tweet yang bersangkutan beserta dengan segala informasi lainnya yang dapat kamu peroleh.
 
