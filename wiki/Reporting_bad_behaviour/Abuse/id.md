@@ -60,7 +60,7 @@ Apabila kamu merasa bahwa komentar/rayuan yang kamu terima memiliki pola yang be
 
 Segera blokir pengguna ini dengan mengeklik kanan nama pengguna mereka dan memilih `Block` pada menu drop-down yang muncul. Mohon diperhatikan bahwa pengguna ini bisa saja akan sadar kalau kamu sudah memblokir mereka — apabila kamu khawatir bahwa hal ini hanya akan memperburuk masalahmu, kamu bisa memilih `Ignore` (Abaikan), yang tidak akan bisa disadari oleh pengguna ini. Rujuk [panduan Discord untuk mengabaikan pengguna](https://support.discord.com/hc/en-us/articles/28084948873623-How-to-Ignore-Users-on-Discord) untuk informasi lebih lanjut.
 
-Setelahnya, segera hubungi para administrator server yang nama-namanya dapat dijumpai pada bagian atas daftar pengguna dan laporkan apa yang terjadi kepada mereka. Apabila kamu tidak tahu siapa-siapa saja yang merupakan administrator server, temukan pengguna yang memiliki logo mahkota di samping namanya — pengguna ini merupakan pemilik server dan merupakan pihak yang paling bertanggung jawab atas apa-apa saja yang terjadi di dalam server mereka.
+Setelahnya, segera hubungi para administrator server dengan mengeklik nama-nama yang ada di paling atas daftar pengguna dan laporkan apa yang terjadi kepada mereka. Apabila kamu tidak tahu siapa-siapa saja yang merupakan administrator server, temukan pengguna yang memiliki logo mahkota di samping namanya — pengguna ini merupakan pemilik server dan merupakan pihak yang paling bertanggung jawab atas apa-apa saja yang terjadi di dalam server mereka.
 
 Apabila tindak pelecehan ini terus berlanjut dan para administrator server tidak kunjung melakukan sesuatu, [mohon beritahukan masalahmu kepada tim Trust & Safety Discord dengan mengisi formulir laporan ini](https://dis.gd/request).
 
