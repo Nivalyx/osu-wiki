@@ -88,7 +88,7 @@ Kami akan menindaklanjuti laporanmu secepatnya.
 
 Kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
 
-Apabila kamu tidak memiliki bukti apa pun kecuali desas-desus atau rumor yang kamu rasa perlu untuk ditindak lebih lanjut, jangan sungkan untuk tetap melapor kepada kami. Kami menanggapi segala keluhan seputar tindak pelecehan yang demikian dengan sungguh-sungguh dan akan memeriksa seluruh laporan yang masuk secara mendalam.
+Apabila kamu tidak memiliki bukti apa pun kecuali desas-desus atau rumor yang kamu rasa perlu untuk ditindak lebih lanjut, jangan sungkan untuk tetap melapor kepada kami. Kami menanggapi segala keluhan yang demikian dengan sungguh-sungguh dan akan memeriksa semua laporan yang masuk secara mendalam.
 
 ## Saya merasa sudah bertindak tidak pantas terhadap pengguna lain dan saya ingin mengakui hal ini {id=own-misconduct}
 
