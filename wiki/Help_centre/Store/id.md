@@ -19,7 +19,7 @@ tags:
 
 Informasi pada artikel ini hanya berlaku bagi produk-produk yang dibeli dari [osu!store](https://osu.ppy.sh/store/listing).
 
-## Saya perlu mengubah alamat saya! {id=address}
+## Saya perlu untuk mengubah alamat saya! {id=address}
 
 Kirimkan email ke alamat [merch@ppy.sh](mailto:merch@ppy.sh) dengan menyertakan nomor pesananmu dan alamat yang benar.
 
