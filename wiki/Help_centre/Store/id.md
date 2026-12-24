@@ -5,14 +5,17 @@ tags:
   - produk
   - keycap
   - deskmat
-outdated_translation: true
-outdated_since: 885d4da2a854ef0af5ad0243ba70a76dbdc486e5
 ---
 
 # osu!store dan cendera mata
 
-*Halaman utama: [Pusat bantuan](/wiki/Help_centre)*\
-*Untuk penyelesaian masalah seputar berbagai produk lawas, kunjungi: [Arsip toko](/wiki/Help_centre/Store/Store_archive)*
+::: alert-note
+**Halaman utama:** [Pusat bantuan](/wiki/Help_centre)
+:::
+
+::: alert-note
+**Catatan:** Untuk penyelesaian masalah produk-produk lawas, kunjungi: [Arsip toko](/wiki/Help_centre/Store/Store_archive)
+:::
 
 Informasi pada artikel ini hanya berlaku bagi produk yang dibeli dari [osu!store](https://osu.ppy.sh/store/listing).
 
