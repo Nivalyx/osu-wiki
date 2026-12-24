@@ -82,7 +82,7 @@ Kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) **sesegera mungkin*
 
 Apabila kamu ingin melampirkan sesuatu yang dapat membuatmu malu, mohon kosongkan bagian yang mengandung aib dari laporanmu.
 
-Kami akan menindaklanjuti laporanmu dengan segera.
+Kami akan menindaklanjuti laporanmu secepat yang kami mampu.
 
 ## Seseorang yang saya kenal dilecehkan oleh salah seorang anggota tim sukarelawan (NAT, GMT), tapi terlalu takut untuk angkat bicara! {id=friend-cannot-report}
 
