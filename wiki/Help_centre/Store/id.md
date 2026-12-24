@@ -49,6 +49,6 @@ Tidak seperti sebagian besar produk osu! lainnya yang dikirimkan dari gudang kam
 
 Apabila produkmu memiliki masalah dalam bentuk apa pun, hubungi kami pada alamat email [merch@ppy.sh](mailto:merch@ppy.sh) dengan menyertakan nomor pesananmu dan penjelasan seputar masalahmu.
 
-## Tidak ada satu pun dari hal di atas yang berhubungan dengan masalah saya! {id=masalah-tidak-terliput}
+## Tidak ada satu pun dari hal-hal ini yang berhubungan dengan masalah saya! {id=masalah-tidak-terliput}
 
 Hubungi [merch@ppy.sh](mailto:merch@ppy.sh) dan kami akan berusaha untuk menyelesaikan masalahmu.
