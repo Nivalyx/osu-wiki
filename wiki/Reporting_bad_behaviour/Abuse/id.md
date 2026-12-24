@@ -58,7 +58,7 @@ Apabila kamu merasa bahwa komentar/rayuan yang kamu terima memiliki pola yang be
 
 ### Pada server Discord publik yang terkait dengan osu! {id=discord}
 
-Segera blokir pengguna ini dengan mengeklik kanan nama pengguna mereka dan memilih `Block` pada menu drop-down yang muncul. Mohon diperhatikan bahwa pengguna. Rujuk [panduan Discord untuk mengabaikan pengguna](https://support.discord.com/hc/en-us/articles/28084948873623-How-to-Ignore-Users-on-Discord) untuk informasi lebih lanjut.
+Segera blokir pengguna ini dengan mengeklik kanan nama pengguna mereka dan memilih `Block` pada menu drop-down yang muncul. Mohon diperhatikan bahwa pengguna ini bisa saja akan sadar kalau kamu sudah memblokir mereka — apabila kamu khawatir bahwa hal ini hanya akan memperburuk masalahmu, kamu bisa memilih untuk Mengabaikan pengguna ini, ya. Rujuk [panduan Discord untuk mengabaikan pengguna](https://support.discord.com/hc/en-us/articles/28084948873623-How-to-Ignore-Users-on-Discord) untuk informasi lebih lanjut.
 
 Note that the user may notice you have blocked them — if you are worried this will make the problem worse elsewhere, you can select Ignore, which the user cannot find out you have done. Refer to Discord's guide to ignoring users for more information.
 
