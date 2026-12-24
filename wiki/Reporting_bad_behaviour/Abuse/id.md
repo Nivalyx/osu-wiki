@@ -90,7 +90,7 @@ Kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan 
 
 Apabila kamu tidak memiliki bukti apa pun kecuali desas-desus atau rumor yang kamu rasa perlu untuk ditindak lebih lanjut, jangan sungkan untuk tetap melapor kepada kami. Kami menanggapi segala keluhan seputar tindak pelecehan yang demikian dengan sungguh-sungguh dan akan memeriksa seluruh laporan yang masuk secara mendalam.
 
-## Saya rasa saya bertindak tidak pantas terhadap orang lain dan saya ingin mengakui hal in {id=own-misconduct}
+## Saya merasa sudah bertindak tidak pantas terhadap pengguna lain dan saya ingin mengakui hal ini {id=own-misconduct}
 
 Send an email to [accounts@ppy.sh](mailto:accounts@ppy.sh) detailing any of your behaviour that you think may have been inappropriate. Include as many screenshots and chat logs as you can, and try to explain the context for why the behaviour may have been inappropriate if it is not immediately obvious.
 
