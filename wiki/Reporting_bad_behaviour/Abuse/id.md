@@ -64,7 +64,7 @@ Setelah itu, segera hubungi para admin server ini dengan mengeklik nama yang ter
 
 Apabila tindak pelecehan ini terus berlanjut dan para admin server tidak kunjung melakukan sesuatu, [mohon beritahukan masalahmu kepada tim Trust & Safety Discord dengan mengisi formulir laporan ini](https://dis.gd/request).
 
-Apabila kamu tahu nama akun osu! milik orang yang mengusikmu, mohon kirimkan email kepada kami pada alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya, dan kasusmu akan diselidiki sesegera mungkin. Mohon diperhatikan bahwa kami tidak bisa bertindak berdasarkan konten yang ada pada layanan pihak ketiga, sehingga kami tidak menjamin bahwa kami akan melakukan sesuatu, tapi kami akan mencatat segala sesuatunya yang dilaporkan.
+Apabila kamu tahu nama akun osu! milik orang yang mengusikmu, mohon kirimkan email kepada kami ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya, dan kasusmu akan diselidiki sesegera mungkin. Mohon diperhatikan bahwa kami tidak bisa bertindak berdasarkan konten yang ada pada layanan pihak ketiga, sehingga kami tidak menjamin bahwa kami akan melakukan sesuatu, tapi kami akan mencatat segala sesuatunya yang dilaporkan.
 
 ### Pada akun Twitter yang tertaut di halaman profil pengguna {id=twitter}
 
@@ -74,7 +74,7 @@ Setelah itu, blokir atau bisukan (mute) pengguna tersebut melalui tombol titik t
 
 Mohon diperhatikan bahwa pengguna yang diblokir akan bisa melihat bahwa kamu sudah memblokir mereka apabila mereka mengecek profil Twitter-mu. Apabila kamu khawatir pemblokiran ini hanya akan memperburuk masalahmu, bisukan mereka. Hal ini akan menghilangkan tweet mereka dari linimasamu dan mencegah kamu untuk bisa melihat konten yang mereka kirim, meski mereka akan tetap bisa melihat dan mengomentari tweet kamu.
 
-Apabila kamu tahu nama akun osu! milik orang yang mengusikmu, mohon kirimkan email kepada kami pada alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya, dan kasusmu akan diselidiki sesegera mungkin. Mohon diperhatikan bahwa kami tidak bisa bertindak berdasarkan konten yang ada pada layanan pihak ketiga, sehingga kami tidak menjamin bahwa kami akan melakukan sesuatu, tapi kami akan mencatat segala sesuatunya yang dilaporkan.
+Apabila kamu tahu nama akun osu! milik orang yang mengusikmu, mohon kirimkan email kepada kami ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya, dan kasusmu akan diselidiki sesegera mungkin. Mohon diperhatikan bahwa kami tidak bisa bertindak berdasarkan konten yang ada pada layanan pihak ketiga, sehingga kami tidak menjamin bahwa kami akan melakukan sesuatu, tapi kami akan mencatat segala sesuatunya yang dilaporkan.
 
 ## Salah seorang anggota tim sukarelawan (NAT, GMT) mendekati/berbicara/bertindak tidak pantas terhadap saya! {id=volunteer}
 
