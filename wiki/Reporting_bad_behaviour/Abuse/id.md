@@ -78,7 +78,7 @@ Apabila kamu tahu nama akun osu! milik orang yang mengusikmu, mohon kirimkan ema
 
 ## Salah seorang anggota tim sukarelawan (NAT, GMT) mendekati/berbicara/bertindak tidak pantas terhadap saya! {id=volunteer}
 
-Kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) **sesegera mungkin** dengan menyertakan informasi yang selengkap-lengkapnya. Hal ini meliputi tangkapan layar, *chat log*, dan bukti apa pun juga yang dapat kamu lampirkan melalui email.
+Kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) **sesegera mungkin** dengan menyertakan informasi yang selengkap-lengkapnya. Hal ini meliputi tangkapan layar, log obrolan, dan bukti apa pun juga yang bisa kamu lampirkan melalui email.
 
 Apabila kamu ingin melampirkan sesuatu yang dapat membuatmu malu, mohon kosongkan bagian yang mengandung aib dari laporanmu.
 
