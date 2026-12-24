@@ -96,6 +96,6 @@ Send an email to [accounts@ppy.sh](mailto:accounts@ppy.sh) detailing any of your
 
 ## Email saya sudah diabaikan! {id=ignored}
 
-Apabila kamu belum menerima balasan atas emailmu setelah beberapa minggu, mohon kirim email baru untuk ditindaklanjuti.
+Apabila emailmu belum dibalas setelah beberapa minggu, mohon kirim email baru untuk ditindaklanjuti.
 
-Email ini kemungkinan hilang di suatu tempat karena satu dan lain hal, namun kami masih tetap ingin menyelidiki laporanmu.
+Email ini kemungkinan hilang di suatu tempat, tapi kami masih tetap ingin menyelidiki laporanmu.
