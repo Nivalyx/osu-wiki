@@ -42,17 +42,19 @@ Apabila kamu merasa bahwa komentar/rayuan yang kamu terima sudah sangat tidak pa
 
 Untuk melapor, klik tombol `Laporkan postingan` yang ada pada pojok kanan atas postingan forum ini.
 
-Apabila postingan ini masih belum dihapus setelah jangka waktu yang wajar, klik pada nama pengguna GMT mana pun yang ada pada halaman di atas. Hal ini akan membawa kamu ke halaman profil mereka masing-masing. Sebagai alternatif, kamu bisa langsung [mengunjungi tautan ini](https://osu.ppy.sh/users/5999631) dan mengeklik anggota GMT mana pun yang sedang online.
+Apabila postingan ini masih belum dihapus setelah jangka waktu yang wajar, klik nama pengguna GMT mana pun yang ada pada halaman di atas. Hal ini akan membawa kamu ke halaman profil mereka masing-masing. Sebagai alternatif, kamu bisa langsung [mengunjungi tautan ini](https://osu.ppy.sh/users/5999631) dan mengeklik nama anggota GMT mana pun yang sedang online.
 
 Apabila sudah, klik tombol amplop yang berada tepat di bawah bendera negara mereka. Setelahnya, layar pesan obrolan pribadi akan terbuka.
 
-Salin tautan postingan yang bermasalah ini dan ceritakan sedikit seputar apa yang terjadi kepada anggota GMT yang bersangkutan. Mereka akan menghapus postingan ini untukmu sesegera mungkin.
+Salin tautan postingan yang bermasalah ini dan ceritakan sedikit seputar apa yang terjadi kepada anggota GMT yang kamu hubungi. Mereka akan menghapus postingan ini untukmu sesegera mungkin.
 
 Apabila postingan ini masih juga belum dihapus setelah jangka waktu yang wajar, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
 
 ### Dalam tempat lainnya di situs osu! {id=other}
 
 Refer to the relevant section of the article [Reporting bad behaviour](/wiki/Reporting_bad_behaviour). If you are not sure how to report the inappropriate conduct in question, contact [a member of the Global Moderation Team](https://osu.ppy.sh/groups/4).
+
+Rujuk bagian yang terkait pada artikel [Melaporkan perilaku yang tidak pantas](/wiki/Reporting_bad_behaviour). 
 
 If you feel like there is a pattern of inappropriate advances/remarks from a given user towards you, these remarks are highly inappropriate, or you are an underage user, please send an email to [abuse@ppy.sh](mailto:abuse@ppy.sh) containing as much information as possible.
 
