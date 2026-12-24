@@ -54,9 +54,7 @@ Apabila postingan ini masih juga belum dihapus setelah jangka waktu yang wajar, 
 
 Rujuk bagian yang terkait pada artikel [Melaporkan perilaku yang tidak pantas](/wiki/Reporting_bad_behaviour). Apabila kamu tidak yakin bagaimana caranya untuk melaporkan tindakan ini, hubungi [salah satu anggota Global Moderation Team](https://osu.ppy.sh/groups/4).
 
-If you feel like there is a pattern of inappropriate advances/remarks from a given user towards you, these remarks are highly inappropriate, or you are an underage user, please send an email to [abuse@ppy.sh](mailto:abuse@ppy.sh) containing as much information as possible.
-
-Apabila kamu merasa bahwa komentar/rayuan yang kamu terima sudah sangat tidak pantas, ini bukan kali pertama pengguna ini berkomentar tidak pantas terhadapmu, atau kamu masih di bawah umur, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
+Apabila kamu merasa bahwa komentar/rayuan yang kamu terima memiliki pola yang berulang, sangat tidak pantas, atau kamu masih di bawah umur, mohon kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
 
 ### Pada server Discord publik yang terkait dengan osu! {id=discord}
 
