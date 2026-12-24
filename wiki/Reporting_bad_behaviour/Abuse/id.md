@@ -80,13 +80,13 @@ Apabila kamu tahu nama akun osu! milik orang yang mengusikmu, mohon kirimkan ema
 
 Kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) **sesegera mungkin** dengan menyertakan informasi yang selengkap-lengkapnya. Hal ini meliputi tangkapan layar, log obrolan, dan bukti apa pun juga yang bisa kamu lampirkan melalui email.
 
-Apabila kamu ingin melampirkan sesuatu yang dapat membuatmu malu, mohon kosongkan bagian yang mengandung aib dari laporanmu.
+Apabila kamu ingin melampirkan sesuatu yang dapat membuatmu malu, mohon kosongkan bagian yang mengandung aib ini dari laporanmu.
 
-Kami akan menindaklanjuti laporanmu secepat yang kami mampu.
+Kami akan menindaklanjuti laporanmu secepatnya.
 
 ## Seseorang yang saya kenal dilecehkan oleh salah seorang anggota tim sukarelawan (NAT, GMT), tapi terlalu takut untuk angkat bicara! {id=friend-cannot-report}
 
-Kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya 
+Kirimkan email ke alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya.
 
 Apabila kamu tidak memiliki bukti apa pun kecuali desas-desus atau rumor yang kamu rasa perlu untuk ditindak lebih lanjut, jangan sungkan untuk tetap melapor kepada kami. Kami menanggapi segala keluhan seputar tindak pelecehan yang demikian dengan sungguh-sungguh dan akan memeriksa seluruh laporan yang masuk secara mendalam.
 
