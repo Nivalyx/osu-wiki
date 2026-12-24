@@ -60,15 +60,15 @@ Apabila kamu merasa bahwa komentar/rayuan yang kamu terima memiliki pola yang be
 
 Segera blokir pengguna ini dengan mengeklik kanan nama pengguna mereka dan memilih `Block` pada menu dropdown yang muncul. Mohon diperhatikan bahwa pengguna ini bisa saja akan sadar kalau kamu sudah memblokir mereka — apabila kamu khawatir bahwa hal ini hanya akan memperburuk masalahmu, kamu bisa memilih `Ignore` (Abaikan), yang tidak akan bisa disadari oleh pengguna ini. Rujuk [panduan Discord untuk mengabaikan pengguna](https://support.discord.com/hc/en-us/articles/28084948873623-How-to-Ignore-Users-on-Discord) untuk informasi lebih lanjut.
 
-Setelahnya, segera hubungi para admin server dengan mengeklik nama yang ada di paling atas daftar pengguna dan laporkan apa yang terjadi kepada mereka. Apabila kamu tidak tahu siapa admin dari server ini, carilah pengguna yang memiliki logo mahkota di samping namanya — mereka adalah pemilik dari server ini dan merupakan pihak yang bertanggung jawab atas apa-apa saja yang terjadi di dalamnya.
+Setelahnya, segera hubungi para admin server ini dengan mengeklik nama yang teratas di daftar pengguna dan laporkan apa yang terjadi kepada mereka. Apabila kamu tidak tahu siapa-siapa saja admin dari server ini, carilah pengguna yang memiliki logo mahkota di samping namanya — mereka adalah pemilik dari server ini dan merupakan pihak yang bertanggung jawab atas apa-apa saja yang terjadi di dalamnya.
 
 Apabila tindak pelecehan ini terus berlanjut dan para admin server tidak kunjung melakukan sesuatu, [mohon beritahukan masalahmu kepada tim Trust & Safety Discord dengan mengisi formulir laporan ini](https://dis.gd/request).
 
-Apabila kamu tahu nama akun osu! milik orang yang mengusikmu, mohon kirimkan email kepada kami pada alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya, dan kasusmu akan diselidiki sesegera mungkin. Mohon diperhatikan bahwa kami tidak bisa 
+Apabila kamu tahu nama akun osu! milik orang yang mengusikmu, mohon kirimkan email kepada kami pada alamat [abuse@ppy.sh](mailto:abuse@ppy.sh) dengan menyertakan informasi yang selengkap-lengkapnya, dan kasusmu akan diselidiki sesegera mungkin. Mohon diperhatikan bahwa kami tidak bisa bertindak berdasarkan konten yang ada di layanan pihak ketiga, sehingga kami tidak menjamin melakukan sesuatu, tapi
 
 Note that we cannot act on content on third party services, so there is no guarantee that we will take action, but we will keep any notes on file.
 
-### Dalam akun Twitter yang tertaut pada halaman profil pengguna {id=twitter}
+### Pada akun Twitter yang tertaut di halaman profil pengguna {id=twitter}
 
 Klik tombol titik tiga yang terdapat pada pojok kanan atas tweet yang bermasalah dan klik `Laporkan Tweet`. Pastikan untuk membaca dan mengikuti petunjuk yang ada secara seksama pada saat kamu melapor. Untuk informasi lebih lanjut seputar proses ini, kamu dapat merujuk pada [panduan Twitter seputar cara melaporkan perilaku yang bersifat menghina](https://help.twitter.com/id/safety-and-security/report-abusive-behavior).
 
