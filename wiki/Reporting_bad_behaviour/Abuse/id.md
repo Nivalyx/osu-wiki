@@ -94,6 +94,8 @@ Apabila kamu tidak memiliki bukti apa pun kecuali desas-desus atau rumor yang ka
 
 Send an email to [accounts@ppy.sh](mailto:accounts@ppy.sh) detailing any of your behaviour that you think may have been inappropriate. Include as many screenshots and chat logs as you can, and try to explain the context for why the behaviour may have been inappropriate if it is not immediately obvious.
 
+Kirimkan email ke alamat [accounts@ppy.sh](mailto:accounts@ppy.sh) dengan merincikan segala tindakanmu yang kamu rasa bisa jadi tidak layak. Sertakan sebanyak mungkin tangkapan layar dan log obrolan yang kamu mampu, dan cobalah untuk menjelaskan 
+
 ## Email saya sudah diabaikan! {id=ignored}
 
 Apabila emailmu belum dibalas setelah beberapa minggu, mohon kirim email baru untuk ditindaklanjuti.
