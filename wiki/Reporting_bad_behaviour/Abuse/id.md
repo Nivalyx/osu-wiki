@@ -52,9 +52,7 @@ Apabila postingan ini masih juga belum dihapus setelah jangka waktu yang wajar, 
 
 ### Dalam tempat lainnya di situs osu! {id=other}
 
-Refer to the relevant section of the article [Reporting bad behaviour](/wiki/Reporting_bad_behaviour). If you are not sure how to report the inappropriate conduct in question, contact [a member of the Global Moderation Team](https://osu.ppy.sh/groups/4).
-
-Rujuk bagian yang terkait pada artikel [Melaporkan perilaku yang tidak pantas](/wiki/Reporting_bad_behaviour). 
+Rujuk bagian yang terkait pada artikel [Melaporkan perilaku yang tidak pantas](/wiki/Reporting_bad_behaviour). Apabila kamu tidak yakin bagaimana caranya untuk melaporkan tindakan ini, hubungi [salah satu anggota Global Moderation Team](https://osu.ppy.sh/groups/4).
 
 If you feel like there is a pattern of inappropriate advances/remarks from a given user towards you, these remarks are highly inappropriate, or you are an underage user, please send an email to [abuse@ppy.sh](mailto:abuse@ppy.sh) containing as much information as possible.
 
