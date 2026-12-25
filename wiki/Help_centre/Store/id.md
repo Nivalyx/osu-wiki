@@ -27,7 +27,7 @@ Apabila pesananmu belum dikirim, kami akan memperbarui alamat ini dan mengirimka
 
 ## Produk saya masih belum sampai! {id=status}
 
-Pada saat membeli produk dari osu!store, kamu akan menerima email yang berisikan nomor pelacakan (tracking number) segera setelah produk kamu dikirimkan.
+Pada saat membeli suatu produk dari osu!store, kamu akan menerima email yang berisikan nomor pelacakan (tracking number) segera setelah produk kamu dikirimkan.
 
 Apabila pesananmu sudah sampai di negaramu tapi masih belum diantarkan, ada kemungkinan pesanan ini tertahan pada kantor pos setempat. Hubungilah layanan pos ini dan sebutkan nomor pelacakanmu untuk memperoleh informasi lebih lanjut! Hal ini terkadang dibutuhkan untuk pembelian internasional yang melibatkan cukai atau pajak/bea masuk lainnya.
 
