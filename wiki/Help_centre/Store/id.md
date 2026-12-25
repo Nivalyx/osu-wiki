@@ -31,23 +31,15 @@ Pada saat membeli produk dari osu!store, kamu akan menerima email yang berisikan
 
 Apabila pesananmu sudah sampai di negaramu tapi masih belum diantarkan, ada kemungkinan pesanan ini tertahan pada kantor pos setempat. Hubungilah layanan pos ini dan sebutkan nomor pelacakanmu untuk memperoleh informasi lebih lanjut! Hal ini terkadang dibutuhkan untuk pembelian internasional yang melibatkan cukai atau pajak/bea masuk lainnya.
 
-Terkadang, suatu pesanan bisa tertahan di dalam sistem pos itu sendiri. Apabila pesananmu tertahan di suatu tempat di Amerika Serikat, ada kemungkinan pesanan ini bisa dilacak melalui [USPS](https://faq.usps.com/s/article/USPS-Tracking-The-Basics) dengan menghubungi lokasi yang tertera pada info pelacakan. Apabila pesananmu tertahan di luar Amerika Serikat, hubungi layanan pos yang ada di negaramu untuk memperoleh bantuan.
+Terkadang, suatu pesanan bisa tertahan di dalam sistem pos itu sendiri. Apabila pesananmu tertahan di suatu tempat di Amerika Serikat, ada kemungkinan pesanan ini bisa dilacak melalui [USPS](https://faq.usps.com/s/article/USPS-Tracking-The-Basics), yang pada umumnya dilakukan dengan menghubungi lokasi yang terkait pada info pelacakan. Apabila pesananmu tertahan di luar Amerika Serikat, hubungi layanan pos yang ada di negaramu untuk memperoleh bantuan.
 
-Jangan sungkan untuk menghubungi [merch@ppy.sh](mailto:merch@ppy.sh) apabila kamu masih merasa bingung, namun mohon diperhatikan bahwa setelah suatu produk tidak lagi berada di tangan kami, kami pun tidak akan dapat mengetahui status pengiriman yang ada secara pasti.
+Jangan sungkan untuk menghubungi [merch@ppy.sh](mailto:merch@ppy.sh) apabila kamu masih merasa bingung, tapi mohon diperhatikan bahwa setelah suatu produk tidak lagi berada di tangan kami, kami pun tidak akan bisa mengetahui status pengiriman yang ada secara pasti.
 
 ## Saya butuh bantuan dengan produk tertentu!
 
 ### oau!tablet {id=osu!tablet}
 
-[Keycap osu!](https://www.thekapco.com/products/osu-pippi-keycap-set) diproduksi dan dikirim oleh The KapCo, dan oleh karenanya kami menyarankan kamu untuk [langsung berbicara dengan layanan dukungan mereka](https://www.thekapco.com/pages/faqs) untuk masalah apa pun yang terkait dengan perangkat ini.
-
-Apabila kamu tidak dapat memperoleh balasan yang memadai dari The KapCo, kirimkan email ke alamat [merch@ppy.sh](mailto:merch@ppy.sh) dan kami akan membantumu sebisa yang kami mampu.
-
-### Deskmat osu! {id=deskmat-osu!}
-
 Tidak seperti sebagian besar produk osu! lainnya yang dikirimkan dari gudang kami di Amerika Serikat, [deskmat osu!](https://osu.ppy.sh/store/products/1347) dikirimkan dari sentra pengiriman berbeda yang terletak di Inggris Raya, Amerika Serikat, dan Australia. Maka dari itu, kami tidak memiliki kendali langsung terhadap setiap item yang dikirim.
-
-Apabila produkmu memiliki masalah dalam bentuk apa pun, hubungi kami pada alamat email [merch@ppy.sh](mailto:merch@ppy.sh) dengan menyertakan nomor pesananmu dan penjelasan seputar masalahmu.
 
 ## Tidak ada satu pun dari hal-hal ini yang berhubungan dengan masalah saya! {id=none}
 
