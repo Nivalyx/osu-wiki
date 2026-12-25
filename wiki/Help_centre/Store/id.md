@@ -39,7 +39,7 @@ Jangan sungkan untuk menghubungi [merch@ppy.sh](mailto:merch@ppy.sh) apabila kam
 
 ### oau!tablet {id=osu!tablet}
 
-Tidak seperti sebagian besar produk osu! lainnya yang dikirimkan dari gudang kami di Amerika Serikat, [deskmat osu!](https://osu.ppy.sh/store/products/1347) dikirimkan dari sentra pengiriman berbeda yang terletak di Inggris Raya, Amerika Serikat, dan Australia. Maka dari itu, kami tidak memiliki kendali langsung terhadap setiap item yang dikirim.
+Tidak seperti sebagian besar produk osu! lainnya yang dikirimkan dari gudang kami di Amerika Serikat, [ osu!tablet (intro)](https://osu.ppy.sh/store/products/1447) dikirimkan dari sentra pengiriman berbeda yang terletak di Inggris Raya, Amerika Serikat, dan Australia. Maka dari itu, kami tidak memiliki kendali langsung terhadap setiap item yang dikirim.
 
 ## Tidak ada satu pun dari hal-hal ini yang berhubungan dengan masalah saya! {id=none}
 
