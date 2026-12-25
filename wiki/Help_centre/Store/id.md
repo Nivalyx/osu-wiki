@@ -41,6 +41,8 @@ Jangan sungkan untuk menghubungi [merch@ppy.sh](mailto:merch@ppy.sh) apabila kam
 
 Tidak seperti sebagian besar produk osu! lainnya yang dikirimkan dari gudang kami di Amerika Serikat, [ osu!tablet (intro)](https://osu.ppy.sh/store/products/1447) dikirimkan dari Hong Kong melalui Hongkong Post e-Express+. Maka dari itu, kami tidak memiliki kendali langsung terhadap setiap item yang dikirim.
 
+Due to trade restrictions between Hong Kong and the United States, we're unable to ship these tablets to the United States.
+
 ## Tidak ada satu pun dari hal-hal ini yang berhubungan dengan masalah saya! {id=none}
 
 Hubungi [merch@ppy.sh](mailto:merch@ppy.sh) dan kami akan berusaha untuk menyelesaikan masalahmu.
