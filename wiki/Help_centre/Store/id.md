@@ -29,7 +29,7 @@ Apabila pesananmu belum dikirim, kami akan memperbarui alamat ini dan mengirimka
 
 Pada saat membeli suatu produk dari osu!store, kamu akan menerima email yang berisikan nomor pelacakan (tracking number) segera setelah produk kamu dikirimkan.
 
-Apabila pesananmu sudah sampai di negaramu tapi masih belum diantarkan, ada kemungkinan pesanan ini tertahan pada kantor pos setempat. Hubungilah layanan pos ini dan sebutkan nomor pelacakanmu untuk memperoleh informasi lebih lanjut! Hal ini terkadang dibutuhkan untuk pembelian internasional yang melibatkan cukai atau pajak/bea masuk lainnya.
+Apabila pesananmu sudah sampai di negaramu tapi masih belum diantarkan, ada kemungkinan pesanan ini tertahan di kantor pos setempat. Hubungilah layanan pos ini dan sebutkan nomor pelacakanmu untuk memperoleh informasi lebih lanjut! Hal ini terkadang dibutuhkan untuk pembelian internasional yang melibatkan cukai atau pajak/bea masuk lainnya.
 
 Terkadang, suatu pesanan bisa tertahan di dalam sistem pos itu sendiri. Apabila pesananmu tertahan di suatu tempat di Amerika Serikat, ada kemungkinan pesanan ini akan bisa dilacak melalui [USPS](https://faq.usps.com/s/article/USPS-Tracking-The-Basics) dengan menghubungi lokasi yang terkait pada info pelacakan. Apabila pesananmu tertahan di luar Amerika Serikat, hubungi layanan pos yang ada di negaramu untuk memperoleh bantuan.
 
