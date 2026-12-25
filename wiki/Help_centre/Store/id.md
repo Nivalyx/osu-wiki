@@ -37,11 +37,9 @@ Jangan sungkan untuk menghubungi [merch@ppy.sh](mailto:merch@ppy.sh) apabila kam
 
 ## Saya butuh bantuan dengan produk tertentu!
 
-### oau!tablet {id=osu!tablet}
+### osu!tablet {id=osu!tablet}
 
 Tidak seperti sebagian besar produk osu! lainnya yang dikirimkan dari gudang kami di Amerika Serikat, [ osu!tablet (intro)](https://osu.ppy.sh/store/products/1447) dikirimkan dari Hong Kong melalui Hongkong Post e-Express+. Karena pembatasan dagang yang berlaku antara Hong Kong dan Amerika Serikat, kami tidak bisa mengirimkan tablet-tablet ini ke Amerika Serikat.
-
-Due to trade restrictions between Hong Kong and the United States, we're unable to ship these tablets to the United States.
 
 ## Tidak ada satu pun dari hal-hal ini yang berhubungan dengan masalah saya! {id=none}
 
