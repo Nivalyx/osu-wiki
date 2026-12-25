@@ -33,7 +33,7 @@ Apabila pesananmu sudah sampai di negaramu tapi masih belum diantarkan, ada kemu
 
 Terkadang, suatu pesanan bisa tertahan di dalam sistem pos itu sendiri. Apabila pesananmu tertahan di suatu tempat di Amerika Serikat, ada kemungkinan pesanan ini bisa dilacak melalui [USPS](https://faq.usps.com/s/article/USPS-Tracking-The-Basics), yang pada umumnya dilakukan dengan menghubungi lokasi yang terkait pada info pelacakan. Apabila pesananmu tertahan di luar Amerika Serikat, hubungi layanan pos yang ada di negaramu untuk memperoleh bantuan.
 
-Jangan sungkan untuk menghubungi [merch@ppy.sh](mailto:merch@ppy.sh) apabila kamu masih merasa bingung, tapi mohon diperhatikan bahwa setelah suatu produk tidak lagi berada di tangan kami, kami pun tidak akan bisa mengetahui status pengiriman yang ada secara pasti.
+Jangan sungkan untuk menghubungi [merch@ppy.sh](mailto:merch@ppy.sh) apabila kamu masih merasa bingung, tapi mohon diperhatikan bahwa setelah suatu produk tidak lagi berada di tangan kami, kami pun tidak akan bisa mengetahui status pengiriman ini secara pasti.
 
 ## Saya butuh bantuan dengan produk tertentu!
 
