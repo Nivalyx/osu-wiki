@@ -44,7 +44,7 @@ Kamu disarankan untuk menghubungi tim ini apabila terdapat masalah seputar akun 
 
 ::: alert-notice
 **Pemberitahuan**
-Untuk melaporkan perilaku tidak pantas yang sudah melebihi batas atau pelecehan seksual dari pengguna mana pun (termasuk moderator), lihat Melaporkan tindak pelecehan](/wiki/Reporting_bad_behaviour/Abuse).
+Untuk melaporkan perilaku tidak pantas yang sudah melebihi batas atau tindak pelecehan seksual dari pengguna mana pun (termasuk moderator), lihat [Melaporkan tindak pelecehan](/wiki/Reporting_bad_behaviour/Abuse).
 :::
 
 - Pengajuan laporan seputar perilaku yang tidak sepantasnya dari salah seorang moderator.
