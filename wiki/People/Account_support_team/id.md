@@ -25,7 +25,7 @@ Email yang masuk pada umumnya akan memerlukan beberapa hari untuk bisa diproses.
 ::: alert-note
 **Lihat juga:** [Pembatasan akun](/wiki/Help_centre/Account_restrictions)
 
-Kamu disarankan untuk menghubungi tim ini apabila terdapat masalah seputar akun yang berada di luar kendalimu. Jangan lupa untuk menyertakan informasi yang selengkap-lengkapnya seputar masalahmu, dan pastikan kamu mengirimkan email ini dari alamat yang terhubung dengan akun osu! kamu.
+Kamu disarankan untuk menghubungi tim ini apabila terdapat masalah seputar akun yang berada di luar kendalimu. Jangan lupa untuk menyertakan informasi yang selengkap-lengkapnya tentang masalahmu, dan pastikan kamu mengirimkan email ini dari alamat yang terhubung dengan akun osu! milikmu.
 
 ### [accounts@ppy.sh](mailto:accounts@ppy.sh)
 
@@ -34,7 +34,7 @@ Kamu disarankan untuk menghubungi tim ini apabila terdapat masalah seputar akun 
   - penghapusan konten profil;
   - penghapusan beatmap;
   - penghapusan postingan dan komentar forum.
-- Perlakuan tidak pantas yang [ingin kamu akui](/wiki/Reporting_bad_behaviour/Handling_foul_play#apa-yang-dapat-saya-lakukan-apabila-saya-telah-melanggar-peraturan?).
+- Perbuatan tidak pantas yang [ingin kamu akui](/wiki/Reporting_bad_behaviour/Handling_foul_play#apa-yang-dapat-saya-lakukan-apabila-saya-telah-melanggar-peraturan?).
 - [Email akun osu!](/wiki/Help_centre/Account#sign-in) yang tidak lagi bisa diakses, atau apabila akunmu telah dicuri.
 - [Pengembalian dan perbaikan ejaan nama pengguna](/wiki/Help_centre/Account#name-changes).
 - [Pendaftaran akun bot](/wiki/Bot_account).
