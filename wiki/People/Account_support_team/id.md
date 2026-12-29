@@ -8,7 +8,7 @@ no_native_review: true
 **Note:** Untuk tim yang memoderasi sub-forum tertentu, lihat [Tim dukungan teknis](/wiki/People/Technical_Support_Team)
 :::
 
-**Tim dukungan akun** (account support team) adalah kelompok pengguna yang bertugas untuk mengelola akun pengguna serta menerima banding terhadap hukuman silence dan pembatasan akun yang dijatuhkan.
+**Tim dukungan akun** (account support team) adalah tim yang mengelola akun pengguna serta menerima banding terhadap hukuman silence dan pembatasan akun yang dijatuhkan.
 
 ## Kontak
 
