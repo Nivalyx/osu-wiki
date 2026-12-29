@@ -47,7 +47,7 @@ Kamu disarankan untuk menghubungi tim ini apabila terdapat masalah seputar akun 
 Untuk melaporkan perilaku tidak pantas yang sudah melebihi batas atau tindak pelecehan seksual dari pengguna mana pun (termasuk moderator), lihat [Melaporkan tindak pelecehan](/wiki/Reporting_bad_behaviour/Abuse).
 :::
 
-- Pengajuan laporan seputar perilaku yang tidak sepantasnya dari salah seorang moderator.
+- Pengajuan laporan seputar perilaku yang tidak pantas dari salah seorang moderator.
 - Pengajuan laporan seputar pelanggaran [kode etik kontributor](/wiki/Rules/Contributor_code_of_conduct) yang dilakukan oleh salah seorang moderator.
 - Permintaan dukungan seputar [masalah pembayaran](/wiki/Help_centre/Account#supporter) pada pesanan [osu!store](https://osu.ppy.sh/store/listing).
 - Permintaan dukungan seputar masalah teknis yang tidak dapat atau belum terselesaikan pada [forum Help](https://osu.ppy.sh/community/forums/5), seperti [masalah konektivitas](/wiki/Help_centre/Client#online-features).
