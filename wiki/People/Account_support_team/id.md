@@ -1,18 +1,18 @@
 ---
 no_native_review: true
-outdated_translation: true
-outdated_since: 564f595d55c5e5665b1281d9caeb729fcad5c853
 ---
 
 # Tim dukungan akun
 
-*Untuk tim yang memoderasi sub-forum tertentu, kunjungi: [Tim dukungan teknis](/wiki/People/Support_Team)*
+::: alert-note
+**Note:** Untuk tim yang memoderasi sub-forum tertentu, lihat [Tim dukungan teknis](/wiki/People/Technical_Support_Team)
+:::
 
-**Tim dukungan akun** (*account support team*) merupakan kelompok pengguna yang bertanggung jawab untuk mengelola akun pengguna serta menerima banding terhadap hukuman *silence* dan *restriction* yang dijatuhkan.
+**Tim dukungan akun** (account support team) adalah kelompok pengguna yang mengelola akun pengguna serta menerima banding terhadap hukuman silence dan pembatasan akun yang dijatuhkan.
 
 ## Kontak
 
-Tim ini **hanya** dapat dihubungi dengan mengirimkan email pada alamat [support@ppy.sh](mailto:support@ppy.sh), [accounts@ppy.sh](mailto:accounts@ppy.sh), atau [privacy@ppy.sh](mailto:privacy@ppy.sh). Identitas para anggota tim ini sengaja dirahasiakan untuk melindungi mereka dari perhatian yang tidak diinginkan.
+Tim ini **hanya** bisa dihubungi dengan mengirimkan email ke [accounts@ppy.sh](mailto:accounts@ppy.sh), [support@ppy.sh](mailto:support@ppy.sh), [privacy@ppy.sh](mailto:privacy@ppy.sh), atau [tournaments@ppy.sh](mailto:privacy@ppy.sh). Identitas para anggota tim ini sengaja dirahasiakan untuk melindungi mereka dari perhatian yang tidak diinginkan.
 
 Pada umumnya, tim dukungan akun akan memerlukan waktu beberapa hari untuk memproses email yang masuk. Apabila emailmu belum dibalas setelah satu minggu, ada baiknya kamu mengirimkan email baru agar laporanmu dapat segera ditindaklanjuti.
 
