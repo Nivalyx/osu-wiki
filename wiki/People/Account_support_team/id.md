@@ -8,7 +8,7 @@ no_native_review: true
 **Note:** Untuk tim yang memoderasi sub-forum tertentu, lihat [Tim dukungan teknis](/wiki/People/Technical_Support_Team)
 :::
 
-**Tim dukungan akun** (account support team) adalah kelompok pengguna yang mengelola akun pengguna serta menerima banding terhadap hukuman silence dan pembatasan akun yang dijatuhkan.
+**Tim dukungan akun** (account support team) adalah kelompok pengguna yang bertugas untuk mengelola akun pengguna serta menerima banding terhadap hukuman silence dan pembatasan akun yang dijatuhkan.
 
 ## Kontak
 
@@ -18,8 +18,12 @@ Pada umumnya, tim dukungan akun akan memerlukan waktu beberapa hari untuk mempro
 
 ## Peran dan fungsi
 
-*Halaman utama: [Pusat Bantuan](/wiki/Help_centre)*\
-*Lihat juga: [Restriction](/wiki/Help_centre/Account_restrictions)*
+::: alert-note
+**Halaman utama:** [Pusat bantuan](/wiki/Help_centre)
+:::
+
+::: alert-note
+**Lihat juga:** [Pembatasan akun](/wiki/Help_centre/Account_restrictions)
 
 Kamu disarankan untuk menghubungi tim ini apabila terdapat masalah seputar akun yang berada di luar kendalimu. Mohon sertakan informasi yang selengkap-lengkapnya seputar masalah yang kamu alami dalam laporanmu, dan pastikan kamu mengirimkan laporan ini dari alamat email yang terhubung dengan akun osu! milikmu.
 
@@ -38,7 +42,10 @@ Kamu disarankan untuk menghubungi tim ini apabila terdapat masalah seputar akun 
 
 ### [support@ppy.sh](mailto:support@ppy.sh)
 
-*Catatan: Untuk melaporkan perilaku buruk yang sudah melebihi batas dan tindak pelecehan seksual dari pengguna mana pun (termasuk moderator), kunjungi [Melaporkan tindak pelecehan](/wiki/Reporting_bad_behaviour/Abuse).*
+::: alert-notice
+**Pemberitahuan**
+Untuk melaporkan perilaku tidak pantas yang sudah melebihi batas atau pelecehan seksual dari pengguna mana pun (termasuk moderator), lihat Melaporkan tindak pelecehan](/wiki/Reporting_bad_behaviour/Abuse).
+:::
 
 - Pengajuan laporan seputar perilaku yang tidak sepantasnya dari salah seorang moderator.
 - Pengajuan laporan seputar pelanggaran [kode etik kontributor](/wiki/Rules/Contributor_code_of_conduct) yang dilakukan oleh salah seorang moderator.
