@@ -14,7 +14,7 @@ no_native_review: true
 
 Tim ini **hanya** bisa dihubungi dengan mengirimkan email ke [accounts@ppy.sh](mailto:accounts@ppy.sh), [support@ppy.sh](mailto:support@ppy.sh), [privacy@ppy.sh](mailto:privacy@ppy.sh), atau [tournaments@ppy.sh](mailto:privacy@ppy.sh). Identitas para anggota tim ini sengaja dirahasiakan untuk melindungi mereka dari perhatian yang tidak diinginkan.
 
-Pada umumnya, tim dukungan akun akan memerlukan waktu beberapa hari untuk memproses email yang masuk. Apabila emailmu belum dibalas setelah satu minggu, ada baiknya kamu mengirimkan email baru agar laporanmu dapat segera ditindaklanjuti.
+Email yang masuk pada umumnya akan memerlukan beberapa hari untuk bisa diproses oleh tim ini. Apabila emailmu belum dibalas setelah satu minggu, ada baiknya kamu mengirimkan email baru agar laporanmu dapat segera ditindaklanjuti.
 
 ## Peran dan fungsi
 
@@ -29,8 +29,8 @@ Kamu disarankan untuk menghubungi tim ini apabila terdapat masalah seputar akun 
 
 ### [accounts@ppy.sh](mailto:accounts@ppy.sh)
 
-- [Pengajuan banding terhadap berbagai pembatasan yang diberlakukan pada akunmu](/wiki/Help_centre/Account_restrictions), yang meliputi:
-  - *silence*;
+- [Pengajuan banding terhadap pembatasan yang diberlakukan pada akunmu](/wiki/Help_centre/Account_restrictions), yang meliputi:
+  - silence;
   - penghapusan konten profil;
   - penghapusan beatmap;
   - penghapusan postingan dan komentar forum.
