@@ -25,11 +25,11 @@ Klik pada lencana di bawah ini untuk membuka daftar grup yang terkait, atau klik
 | 28 | [![BN](/wiki/shared/group/BN.png)](https://osu.ppy.sh/groups/28) | [Beatmap Nominators](/wiki/People/Beatmap_Nominators) | Users going above and beyond the call to ensure beatmaps get qualified |
 | 29 | ![BOT](/wiki/shared/group/BOT.png) | [Chat Bots](/wiki/Bot_account)[^private] | Akun-akun khusus yang dijalankan oleh layanan otomatis alih-alih manusia |
 | 31 | [![LVD](/wiki/shared/group/LVD.png)](https://osu.ppy.sh/groups/31) | [Project Loved](/wiki/People/Project_Loved_Team) | Mengapresiasi beatmap-beatmap yang paling dicintai oleh komunitas |
-| 32 | [![BN](/wiki/shared/group/BN-prob.png)](https://osu.ppy.sh/groups/32) | [Beatmap Nominators (Probationary)](/wiki/People/Beatmap_Nominators#probationary-beatmap-nominators) | Probationary BN that await a positive evaluation to confirm their presence in the team as a full member. |
+| 32 | [![BN](/wiki/shared/group/BN-prob.png)](https://osu.ppy.sh/groups/32) | [Beatmap Nominators (Probationary)](/wiki/People/Beatmap_Nominators#probationary-beatmap-nominators) | BN dalam masa uji coba (probation) yang Probationary BN that await a positive evaluation to confirm their presence in the team as a full member. |
 | 33 | ![PPY](/wiki/shared/group/PPY.png) | ppy[^private] | Dikhususkan untuk [peppy](/wiki/People/peppy), pembuat osu! |
 | 35 | [![FA](/wiki/shared/group/FA.png)](https://osu.ppy.sh/groups/35) | [Featured Artist](/wiki/People/Featured_Artists) | Para musisi yang sudah bermitra dengan osu! |
 | 47 |  | Announce[^private] | Para pengguna dengan izin untuk mengirimkan [pesan pengumuman](/wiki/Announcement_messages) |
-| 48 | [![BSC](/wiki/shared/group/BSC.png)](https://osu.ppy.sh/groups/48) | [Beatmap Spotlight Curators](/wiki/People/Beatmap_Spotlight_Curators) | Bertanggung jawab menyeleksi map-map berkualitas untuk [Beatmap Spotlights](/wiki/Beatmap_Spotlights) |
+| 48 | [![BSC](/wiki/shared/group/BSC.png)](https://osu.ppy.sh/groups/48) | [Beatmap Spotlight Curators](/wiki/People/Beatmap_Spotlight_Curators) | Bertanggung jawab menyeleksi beatmap-beatmap berkualitas untuk [Beatmap Spotlights](/wiki/Beatmap_Spotlights) |
 | 50 | [![TC](/wiki/shared/group/TC.png)](https://osu.ppy.sh/groups/50) | [Tournament Committee](/wiki/People/Tournament_Committee) | Memastikan skena [tournamen](/wiki/Tournaments) dan [kontes](/wiki/Contests) tetap adil dan menyenangkan bagi semua |
 
 ## Notes
