@@ -8,7 +8,7 @@ no_native_review: true
 
 Tim pengelola ini secara rutin mengamati [pelacak masalah repositori](https://github.com/ppy/osu-wiki/issues) dan meninjau pull request (permintaan edit) dari para kontributor. Tidak seperti kontributor lainnya, mereka bisa menyunting pull request dan menggabungkan pull request ini ke branch `master` repositori, yang membuat perubahan yang ada menjadi publik.
 
-Apabila kamu butuh bantuan dengan membuat kontribusi atau ingin pull request kamu ditinjau, kirimkanlah pesan pada kanal `#osu-wiki` di [server Discord osu!](/wiki/Community/Discord_servers#official) agar para pengelola ini atau kontributor lainnya dapat membantumu (seluruh pengelola osu! wiki dapat berkomunikasi dalam Bahasa Inggris).
+Apabila kamu butuh bantuan dengan membuat kontribusi atau ingin pull request kamu ditinjau, kirimkan pesan pada kanal `#osu-wiki` di [server Discord osu!](/wiki/Community/Discord_servers#official) agar para pengelola ini atau kontributor lainnya dapat membantumu (semua pengelola osu! wiki bisa berbicara Bahasa Inggris).
 
 ## Pengelola wiki
 
