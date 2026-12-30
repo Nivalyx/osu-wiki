@@ -20,7 +20,7 @@ Laporan yang terkirim secara tidak sengaja akan diabaikan. Meski begitu, penggun
 | Plagiarisme beatmap atau pelanggaran hak cipta lainnya | Kirimkan klaim DMCA ke [copyright@ppy.sh](mailto:copyright@ppy.sh) sesuai dengan [kebijakan hak cipta osu!](/wiki/Legal/Copyright) yang berlaku |
 | Pelecehan seksual atau perilaku menyimpang yang berlebihan | Rujuk artikel [Melaporkan tindak pelecehan](/wiki/Reporting_bad_behaviour/Abuse) |
 
-Untuk segala bentuk pelanggaran lainnya, ikuti instruksi di bawah ini.
+Untuk segala bentuk pelanggaran lainnya, ikuti petunjuk-petunjuk di bawah ini.
 
 ## Obrolan permainan
 
