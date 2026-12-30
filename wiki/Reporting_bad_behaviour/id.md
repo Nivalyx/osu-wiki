@@ -98,10 +98,10 @@ Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang 
 
 ### Diskusi beatmap
 
-![](img/report-user-discussion-ID.png "Tautan laporan pada halaman diskusi beatmap")
+![](img/report-user-discussion-ID.png "Tautan laporan pada postingan diskusi beatmap")
 
-1. Klik tautan `laporkan` yang tertera di bawah topik diskusi beatmap.
-2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
+1. Klik tautan `laporkan` yang ada di bawah postingan diskusi beatmap.
+2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran ini.
 
 ### Skor
 
