@@ -37,7 +37,7 @@ Apabila kamu butuh bantuan dengan membuat kontribusi atau ingin pull request kam
 
 ## Pengelola berita
 
-Nama-nama di bawah ini merupakan para pengelola yang (di samping tanggung jawab rutin mereka) juga menyeleksi, menyunting, dan menyetujui seluruh [postingan berita](https://osu.ppy.sh/home/news) yang muncul pada situs web osu!.
+Berikut ini adalah para pengelola yang, di samping tanggung jawab rutin mereka, juga memilah, menyunting, dan menyetujui semua [postingan berita](https://osu.ppy.sh/home/news) yang muncul pada situs web osu!.
 
 | Profil osu! | Profil GitHub |
 | :-- | :-- |
@@ -49,7 +49,7 @@ Nama-nama di bawah ini merupakan para pengelola yang (di samping tanggung jawab 
 
 ## Pengelola terdahulu
 
-Nama-nama di bawah ini merupakan para pengelola yang tidak lagi terdaftar sebagai anggota [tim wiki](https://github.com/orgs/ppy/teams/wiki/members). Hal ini juga meliputi para pengelola [tatanan MediaWiki](/wiki/History_of_osu!/osu!_wiki#mediawiki-(2011---2017)), yang mengampu osu! wiki sebelum wiki ini dipindahkan ke GitHub.
+Berikut ini adalah para pengelola yang tidak lagi terdaftar sebagai anggota [tim wiki](https://github.com/orgs/ppy/teams/wiki/members). Hal ini juga meliputi para pengelola [tatanan MediaWiki](/wiki/History_of_osu!/osu!_wiki#mediawiki-(2011---2017)), yang mengampu osu! wiki sebelum wiki ini dipindahkan ke GitHub.
 
 - ::{ flag=RU }:: [Dellirium](https://osu.ppy.sh/users/519032)
 - ::{ flag=NZ }:: [deadbeat](https://osu.ppy.sh/users/128370)
