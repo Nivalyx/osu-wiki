@@ -117,16 +117,16 @@ Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang 
 
 ![](img/report-score-beatmap-ID.png "Tombol laporan pada permainan teratas di papan peringkat beatmap")
 
-1. Layangkan kursormu ke atas skor yang kamu anggap tidak wajar.
+1. Layangkan kursormu ke atas skor yang bermasalah.
 2. Pada ujung kanan bilah skor, klik tombol titik tiga yang muncul dan pilih `Laporkan Skor`.
 3. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
 
 ### Team
 
-![](img/report-team.png "The report button on a team listing")
+![](img/report-team.png "Tombol laporan pada daftar tim")
 
-1. Press the button with three vertical dots and select `Report Team`.
-2. Select the category and add details.
+1. Klik tombol titik tiga yang ada di bawah nama tim dan pilih `Laporkan Tim`.
+2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran ini.
 
 ## Rujukan
 
