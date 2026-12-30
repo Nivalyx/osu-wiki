@@ -49,7 +49,7 @@ Apabila nama pengguna ini mengandung spasi, ganti semua spasi yang ada dengan ga
 
 ![](img/report-user-2-ID.png "Dialog laporan pengguna di dalam permainan")
 
-Metode ini dapat digunakan apabila pengguna yang melanggar berada tepat di hadapanmu sebagai berikut:
+Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang melanggar:
 
 1. Klik nama pengguna yang ingin kamu laporkan dan pilih tombol merah yang bertuliskan `Laporkan Pengguna...`
 2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
