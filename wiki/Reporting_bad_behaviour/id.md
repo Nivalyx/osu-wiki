@@ -17,6 +17,7 @@ Laporan yang terkirim secara tidak sengaja akan diabaikan. Meski begitu, penggun
 | Konten yang tidak pantas di dalam beatmap [Ranked](/wiki/Beatmap/Category#ranked)[^invalid-reports] | [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team) (NAT) atau [GMT](/wiki/People/Global_Moderation_Team), melalui situs web [BN Management](https://bn.mappersguild.com/reports) |
 | Perilaku yang tidak pantas dari anggota [Beatmap Nominator](/wiki/People/Beatmap_Nominators) | [NAT](/wiki/People/Nomination_Assessment_Team), melalui situs web [BN Management](https://bn.mappersguild.com/reports) |
 | Perilaku yang tidak pantas dari anggota [NAT](/wiki/People/Nomination_Assessment_Team) atau [GMT](/wiki/People/Global_Moderation_Team) | [Tim dukungan akun](/wiki/People/Account_support_team) melalui [support@ppy.sh](mailto:support@ppy.sh) |
+| Plagiarisme beatmap atau pelanggaran hak cipta lainnya | Kirimkan klaim DMCA ke [copyright@ppy.sh](mailto:copyright@ppy.sh) sesuai dengan [kebijakan hak cipta osu!](/wiki/Legal/Copyright) yang berlaku |
 | Pelecehan seksual atau perilaku menyimpang yang berlebihan | Rujuk artikel [Melaporkan tindak pelecehan](/wiki/Reporting_bad_behaviour/Abuse) |
 
 Untuk segala bentuk pelanggaran lainnya, ikuti instruksi di bawah ini.
