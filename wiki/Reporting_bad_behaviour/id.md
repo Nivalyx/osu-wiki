@@ -6,7 +6,7 @@ no_native_review_since: 3e13544563f9c2c5e457eb1b87128f8219535ad9
 
 osu! memiliki tim moderator khusus, [Global Moderation Team](/wiki/People/Global_Moderation_Team) (GMT), yang bertugas untuk menjaga permainan ini beserta lingkungannya tetap bersih dan aman. Apabila kamu menemukan perilaku yang menyimpang atau konten yang tidak pantas, laporkan hasil temuanmu melalui salah satu jalur pelaporan di bawah ini. Sebagai alternatif, kamu juga bisa menghubungi salah satu moderator yang sedang online secara langsung apabila laporanmu belum ditangani secara layak setelah sekian waktu — mohon lakukan hal ini hanya sebagai upaya terakhirmu.
 
-Laporan yang terkirim secara tidak sengaja akan diabaikan. Meskipun demikian, pengguna yang dengan sengaja mengirimkan laporan palsu akan terancam untuk di-[silence](/wiki/Silence).
+Laporan yang terkirim secara tidak sengaja akan diabaikan. Meski begitu, pengguna yang dengan sengaja mengirimkan laporan yang tidak valid akan terancam untuk di-[silence](/wiki/Silence).
 
 ## Kasus-kasus khusus
 
