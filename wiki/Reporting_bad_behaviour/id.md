@@ -60,8 +60,8 @@ Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang 
 
 ![](img/report-lazer-2.png "Dialog laporan di dalam permainan")
 
-1. Right click or long press the offending user's username and press the red button titled `Report`.
-2. Select the category and add details (optional unless the chosen category is `Other (type below)`).
+1. Klik kanan atau tahan nama pengguna yang melanggar, dan klik tombol merah yang bertuliskan `Lapor`.
+2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran ini (opsional kecuali apabila kategori yang dipilih adalah `Lainnya (ketik di bawah)`).
 
 ## Situs web
 
