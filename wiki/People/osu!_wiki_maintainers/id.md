@@ -6,9 +6,9 @@ no_native_review: true
 
 **Pengelola osu! wiki** (osu! wiki maintainer) adalah tim yang mengelola [osu! wiki](/wiki/osu!_wiki) melalui [repositori osu-wiki di GitHub](https://github.com/ppy/osu-wiki).
 
-Tim pengelola ini secara rutin mengamati [pelacak masalah repositori](https://github.com/ppy/osu-wiki/issues) dan meninjau pull request (permintaan edit) dari para kontributor. Tidak seperti kontributor lainnya, mereka bisa menyunting pull request dan menggabungkan pull request ini ke branch `master` repositori, yang membuat perubahan yang ada menjadi publik.
+Tim pengelola ini secara rutin mengamati [pelacak masalah repositori](https://github.com/ppy/osu-wiki/issues) dan meninjau pull request (permintaan edit) dari para kontributor. Tidak seperti kontributor lainnya, mereka bisa menyunting pull request dan menggabungkan pull request ini ke branch `master` repositori, yang membuat perubahan ini menjadi publik.
 
-Apabila kamu butuh bantuan dengan membuat kontribusi atau ingin pull request kamu ditinjau, kirimkan pesan pada kanal `#osu-wiki` di [server Discord osu!](/wiki/Community/Discord_servers#official) agar para pengelola ini atau kontributor lainnya dapat membantumu (semua pengelola osu! wiki bisa berbicara Bahasa Inggris).
+Apabila kamu butuh bantuan dengan membuat kontribusi atau ingin pull request kamu ditinjau, kirimkan pesan pada kanal `#osu-wiki` di [server Discord osu!](/wiki/Community/Discord_servers#official) dan salah seorang pengelola atau kontributor lainnya akan membantumu (semua pengelola osu! wiki bisa berbicara Bahasa Inggris).
 
 ## Pengelola wiki
 
