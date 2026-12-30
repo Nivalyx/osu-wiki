@@ -28,7 +28,7 @@ Untuk segala bentuk pelanggaran lainnya, ikuti petunjuk-petunjuk di bawah ini.
 
 ![](img/report-command.jpg "Contoh penggunaan perintah !report")
 
-Perilaku yang menyimpang di dalam chat adalah pelanggaran yang paling umum terjadi. Untuk melaporkan hal ini, gunakan [perintah `!report`](https://osu.ppy.sh/community/forums/topics/34843), idealnya pada kanal di mana pelanggaran ini terjadi. Jangan takut untuk melapor: apabila pesan yang kamu tulis dimulai dengan `!report` dan diikuti oleh spasi, **pesanmu hanya akan dapat dilihat oleh para moderator** tanpa diketahui oleh para pengguna lainnya. Di samping itu, kamu juga dapat melapor melalui [menu dalam permainan](#menu-dalam-permainan) sebagaimana yang dijelaskan di bawah apabila kamu masih merasa ragu.
+Perilaku yang menyimpang di dalam chat adalah pelanggaran yang paling umum terjadi. Untuk melaporkan hal ini, gunakan [perintah `!report`](https://osu.ppy.sh/community/forums/topics/34843), idealnya pada kanal di mana pelanggaran ini terjadi. Jangan takut untuk melapor: apabila pesan yang kamu tulis dimulai dengan `!report` dan diikuti oleh spasi, **pesanmu hanya akan bisa dilihat oleh para moderator** tanpa bisa dilihat oleh pengguna lain mana pun juga. Kamu juga bisa melapor melalui [menu permainan](#stable-reports) sebagaimana yang dijelaskan di bawah ini, atau melalui [halaman profil pengguna yang melanggar](#profile-page), apabila kamu masih merasa khawatir.
 
 Perintah ini dapat dikirim baik dengan mau pun tanpa penjelasan lebih lanjut sebagai berikut:
 
