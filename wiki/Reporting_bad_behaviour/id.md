@@ -45,9 +45,9 @@ Apabila nama pengguna ini mengandung spasi, ganti semua spasi yang ada dengan ga
 
 ### Menu dalam permainan di osu!(stable) {id=stable-reports}
 
-![](img/report-user-1-ID.png "Menu tindakan pengguna beserta tombol untuk melapor di dalamnya")
+![](img/report-user-1-ID.png "Menu tindakan pengguna beserta tombol untuk melapor")
 
-![](img/report-user-2-ID.png "Dialog pelaporan pengguna dalam permainan")
+![](img/report-user-2-ID.png "Dialog laporan pengguna di dalam permainan")
 
 Metode ini dapat digunakan apabila pengguna yang melanggar berada tepat di hadapanmu sebagai berikut:
 
