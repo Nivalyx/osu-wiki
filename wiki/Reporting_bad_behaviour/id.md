@@ -103,13 +103,13 @@ Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang 
 1. Klik tautan `laporkan` yang ada di bawah postingan diskusi beatmap.
 2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran ini.
 
-### Skor
+### Daftar skor
 
-![](img/report-score-user-ID.png "Tombol \"Laporkan Skor\" pada halaman profil pengguna")
+![](img/report-score-user-ID.png "Tombol laporan pada permainan teratas di halaman profil pengguna")
 
 #### Halaman profil pengguna
 
-1. Tuju bagian `Peringkat` atau `Historis` dan layangkan kursormu ke atas skor yang kamu anggap tidak wajar.
+1. Gulirkan layar ke bagian `Peringkat`, atau `Historis` apabila kamu permainan terkini, dan layangkan kursormu ke atas skor ini.
 2. Pada ujung kanan bilah skor, klik tombol titik tiga yang muncul dan pilih `Laporkan Skor`.
 3. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
 
