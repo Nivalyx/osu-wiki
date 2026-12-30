@@ -4,17 +4,17 @@ no_native_review_since: 3e13544563f9c2c5e457eb1b87128f8219535ad9
 
 # Melaporkan perilaku yang tidak pantas
 
-osu! memiliki tim moderator khusus, [Global Moderation Team](/wiki/People/Global_Moderation_Team) (GMT), yang bertugas untuk menjaga permainan ini beserta lingkungannya tetap bersih dan aman. Apabila kamu menemukan perilaku yang menyimpang atau konten yang tidak pantas, laporkan hasil temuanmu melalui salah satu jalur pelaporan di bawah ini. Sebagai alternatif, kamu juga dapat menghubungi salah satu moderator yang sedang online secara langsung apabila laporanmu belum ditanggapi setelah sekian waktu — mohon lakukan hal ini hanya sebagai upaya terakhirmu.
+osu! memiliki tim moderator khusus, [Global Moderation Team](/wiki/People/Global_Moderation_Team) (GMT), yang bertugas untuk menjaga permainan ini beserta lingkungannya tetap bersih dan aman. Apabila kamu menemukan perilaku yang menyimpang atau konten yang tidak pantas, laporkan hasil temuanmu melalui salah satu jalur pelaporan di bawah ini. Sebagai alternatif, kamu juga bisa menghubungi salah satu moderator yang sedang online secara langsung apabila laporanmu belum ditangani secara layak setelah sekian waktu — mohon lakukan hal ini hanya sebagai upaya terakhirmu.
 
 Laporan yang terkirim secara tidak sengaja akan diabaikan. Meskipun demikian, pengguna yang dengan sengaja mengirimkan laporan palsu akan terancam untuk di-[silence](/wiki/Silence).
 
-## Kasus khusus
+## Kasus-kasus khusus
 
 | Jenis pelanggaran | Pihak yang dapat dihubungi |
 | :-- | :-- |
 | Scamming/phishing di dalam pesan pribadi | Kirimkan laporan seperti biasa |
-| Pesan pribadi lainnya yang bersifat menghina/tidak pantas | **Tidak ada**: mohon [abaikan pengguna ini](/wiki/Client/Interface/Chat_console#daftar-perintah). Untuk mengabaikan seseorang secara permanen, gunakan daftar abai (ignore list) yang ada pada menu [Options](/wiki/Client/Options) atau blokir pengguna ini melalui tombol yang terdapat pada halaman profil mereka. |
-| Konten yang tidak pantas dalam beatmap [Ranked](/wiki/Beatmap/Category#ranked)[^invalid-reports] | [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team) (NAT) atau [GMT](/wiki/People/Global_Moderation_Team), melalui situs web [BN Management](https://bn.mappersguild.com/reports) |
+| Pesan pribadi lainnya yang bersifat menghina/tidak pantas | **Tidak ada**: mohon [abaikan pengguna ini](/wiki/Client/Interface/Chat_console#daftar-perintah). Untuk mengabaikan seseorang secara permanen, gunakan daftar abai (ignore list) yang ada pada menu [Options](/wiki/Client/Options) atau blokir pengguna ini melalui tombol yang ada pada halaman profil mereka. |
+| Konten yang tidak pantas di dalam beatmap [Ranked](/wiki/Beatmap/Category#ranked)[^invalid-reports] | [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team) (NAT) atau [GMT](/wiki/People/Global_Moderation_Team), melalui situs web [BN Management](https://bn.mappersguild.com/reports) |
 | Perilaku yang tidak pantas dari anggota [Beatmap Nominator](/wiki/People/Beatmap_Nominators) | [NAT](/wiki/People/Nomination_Assessment_Team), melalui situs web [BN Management](https://bn.mappersguild.com/reports) |
 | Perilaku yang tidak pantas dari anggota [NAT](/wiki/People/Nomination_Assessment_Team) atau [GMT](/wiki/People/Global_Moderation_Team) | [Tim dukungan akun](/wiki/People/Account_support_team) melalui [support@ppy.sh](mailto:support@ppy.sh) |
 | Pelecehan seksual atau perilaku menyimpang yang berlebihan | Rujuk artikel [Melaporkan tindak pelecehan](/wiki/Reporting_bad_behaviour/Abuse) |
