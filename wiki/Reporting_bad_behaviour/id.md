@@ -109,9 +109,9 @@ Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang 
 
 #### Halaman profil pengguna
 
-1. Gulirkan layar ke bagian `Peringkat`, atau `Historis` apabila kamu permainan terkini, dan layangkan kursormu ke atas skor ini.
+1. Gulirkan layar ke bagian `Peringkat`, atau `Historis` untuk mencari skor-skor terkini, dan layangkan kursormu ke atas skor yang bermasalah.
 2. Pada ujung kanan bilah skor, klik tombol titik tiga yang muncul dan pilih `Laporkan Skor`.
-3. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
+3. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran ini.
 
 #### Papan peringkat beatmap
 
@@ -120,6 +120,13 @@ Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang 
 1. Layangkan kursormu ke atas skor yang kamu anggap tidak wajar.
 2. Pada ujung kanan bilah skor, klik tombol titik tiga yang muncul dan pilih `Laporkan Skor`.
 3. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
+
+### Team
+
+![](img/report-team.png "The report button on a team listing")
+
+1. Press the button with three vertical dots and select `Report Team`.
+2. Select the category and add details.
 
 ## Rujukan
 
