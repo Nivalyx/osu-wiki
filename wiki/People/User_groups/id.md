@@ -16,12 +16,12 @@ Pada daftar ini, kamu dapat mengeklik lencana kelompok yang tertera untuk meliha
 
 Clicking the badges will lead to the respective group listings, while the names link to the wiki articles.
 
-Klik pada lencana di bawah ini untuk mengakses daftar grup yang terkait, atau klik nama untuk membuka artikel wiki.
+Klik pada lencana di bawah ini untuk mengakses daftar grup yang terkait, atau klik nama masing-masing kelopmok untuk membuka artikel wiki kelompok ini.
 
 | ID | Lencana | Nama | Deskripsi |
 | :-: | :-: | :-- | :-- |
 | 4 | [![GMT](/wiki/shared/group/GMT.png)](https://osu.ppy.sh/groups/4) | [Global Moderation Team](/wiki/People/Global_Moderation_Team) | Mengawasi forum dan obrolan permainan |
-| 7 | [![NAT](/wiki/shared/group/NAT.png?20231028)](https://osu.ppy.sh/groups/7) | [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team) | Managing the Beatmap Nominators |
+| 7 | [![NAT](/wiki/shared/group/NAT.png?20231028)](https://osu.ppy.sh/groups/7) | [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team) | Mengelola para Beatmap Nominator |
 | 11 | [![DEV](/wiki/shared/group/DEV.png?20231028)](https://osu.ppy.sh/groups/11) | [Developers](/wiki/People/Developers) | Making the game awesome by adding new features and fixing the bugs |
 | 16 | [![ALM](/wiki/shared/group/ALM.png)](https://osu.ppy.sh/groups/16) | [osu! Alumni](/wiki/People/osu!_Alumni) | Those known for their contributions who have since moved on |
 | 22 | [![SPT](/wiki/shared/group/SPT.png)](https://osu.ppy.sh/groups/22) | [Technical Support Team](/wiki/People/Technical_Support_Team) | Help and assistance |
