@@ -14,6 +14,10 @@ Berikut ini adalah daftar **kelompok pengguna** yang sebagian besarnya terdiri d
 
 Pada daftar ini, kamu dapat mengeklik lencana kelompok yang tertera untuk melihat daftar anggota tiap-tiap kelompok atau pada nama kelompok untuk membuka halaman wikinya masing-masing.
 
+Clicking the badges will lead to the respective group listings, while the names link to the wiki articles.
+
+Klik lencana di bawah ini untuk melihat daftar grup yang terkait, atau klik nama untuk membuka artikel wiki.
+
 | ID | Lencana | Nama | Deskripsi |
 | :-: | :-: | :-- | :-- |
 | 4 | [![GMT](/wiki/shared/group/GMT.png)](https://osu.ppy.sh/groups/4) | [Global Moderation Team](/wiki/People/Global_Moderation_Team) | Mengawasi forum dan *in-game chat* |
