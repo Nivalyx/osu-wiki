@@ -30,7 +30,7 @@ Klik pada lencana di bawah ini untuk membuka daftar grup yang terkait, atau klik
 | 35 | [![FA](/wiki/shared/group/FA.png)](https://osu.ppy.sh/groups/35) | [Featured Artist](/wiki/People/Featured_Artists) | Para musisi yang sudah bermitra dengan osu! |
 | 47 |  | Announce[^private] | Para pengguna dengan izin untuk mengirimkan [pesan pengumuman](/wiki/Announcement_messages) |
 | 48 | [![BSC](/wiki/shared/group/BSC.png)](https://osu.ppy.sh/groups/48) | [Beatmap Spotlight Curators](/wiki/People/Beatmap_Spotlight_Curators) | Bertanggung jawab menyeleksi map-map berkualitas untuk [Beatmap Spotlights](/wiki/Beatmap_Spotlights) |
-| 50 | [![TC](/wiki/shared/group/TC.png)](https://osu.ppy.sh/groups/50) | [Tournament Committee](/wiki/People/Tournament_Committee) | Helping ensure the [tournament](/wiki/Tournaments) and [contest](/wiki/Contests) scenes remain fair and fun for all |
+| 50 | [![TC](/wiki/shared/group/TC.png)](https://osu.ppy.sh/groups/50) | [Tournament Committee](/wiki/People/Tournament_Committee) | Memastikan skena [tournamen](/wiki/Tournaments) dan [kontes](/wiki/Contests) tetap adil dan menyenangkan bagi semua |
 
 ## Notes
 
