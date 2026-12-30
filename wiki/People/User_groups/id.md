@@ -34,4 +34,4 @@ Klik pada lencana di bawah ini untuk membuka daftar grup yang terkait, atau klik
 
 ## Notes
 
-[^private]: Daftar pengguna grup ini tidak bersifat publik.
+[^private]: Daftar pengguna kelompok ini tidak bersifat publik.
