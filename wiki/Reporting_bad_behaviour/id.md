@@ -45,9 +45,9 @@ Apabila nama pengguna ini mengandung spasi, ganti semua spasi yang ada dengan ga
 
 ### Menu dalam permainan di osu!(stable) {id=stable-reports}
 
-![](img/report-user-1-ID.png "Menu tindakan pengguna beserta tombol untuk melapor")
+![](img/report-user-1-ID.png "Menu tindakan pengguna dengan tombol untuk melapor")
 
-![](img/report-user-2-ID.png "Dialog laporan pengguna di dalam permainan")
+![](img/report-user-2-ID.png "Dialog laporan di dalam permainan")
 
 Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang melanggar:
 
@@ -56,9 +56,9 @@ Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang 
 
 ### Chat reporting menu in osu!(lazer) {id=lazer-reports}
 
-![](img/report-lazer-1.png "Chat action menu with the report dialog")
+![](img/report-lazer-1.png "Menu tindakan obrolan dengan pilihan untuk melapor")
 
-![](img/report-lazer-2.png "In-game report dialog")
+![](img/report-lazer-2.png "Dialog laporan di dalam permainan")
 
 1. Right click or long press the offending user's username and press the red button titled `Report`.
 2. Select the category and add details (optional unless the chosen category is `Other (type below)`).
