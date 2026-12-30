@@ -49,7 +49,7 @@ Berikut ini adalah para pengelola yang, di samping tanggung jawab rutin mereka, 
 
 ## Pengelola terdahulu
 
-Berikut ini adalah para pengelola yang tidak lagi terdaftar sebagai anggota [tim wiki](https://github.com/orgs/ppy/teams/wiki/members). Hal ini juga meliputi para pengelola [tatanan MediaWiki](/wiki/History_of_osu!/osu!_wiki#mediawiki-(2011---2017)), yang mengampu osu! wiki sebelum wiki ini dipindahkan ke GitHub.
+Berikut ini adalah para pengelola yang tidak lagi terdaftar sebagai anggota [tim wiki](https://github.com/orgs/ppy/teams/wiki/members). Nama-nama ini juga meliputi para pengelola [tatanan MediaWiki](/wiki/History_of_osu!/osu!_wiki#mediawiki-(2011---2017)), yang mengampu osu! wiki sebelum wiki ini dipindahkan ke GitHub.
 
 - ::{ flag=RU }:: [Dellirium](https://osu.ppy.sh/users/519032)
 - ::{ flag=NZ }:: [deadbeat](https://osu.ppy.sh/users/128370)
