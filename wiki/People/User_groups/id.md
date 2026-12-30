@@ -12,11 +12,7 @@ tags:
 
 Berikut ini adalah daftar **kelompok pengguna** yang sebagian besarnya terdiri dari para anggota komunitas yang membantu memelihara osu!. Hampir semua kelompok pengguna ini bisa dikenali dari warna [forum](/wiki/Community/Forum), warna [obrolan](/wiki/Client/Interface/Chat_console), [gelar pengguna](/wiki/Community/User_title), dan/atau lencana kelompok pengguna mereka.
 
-Pada daftar ini, kamu dapat mengeklik lencana kelompok yang tertera untuk melihat daftar anggota tiap-tiap kelompok atau pada nama kelompok untuk membuka halaman wikinya masing-masing.
-
-Clicking the badges will lead to the respective group listings, while the names link to the wiki articles.
-
-Klik pada lencana di bawah ini untuk mengakses daftar grup yang terkait, atau klik nama masing-masing kelopmok untuk membuka artikel wiki kelompok ini.
+Klik pada lencana di bawah ini untuk membuka daftar grup yang terkait, atau klik nama masing-masing kelompok untuk mengunjungi artikel wiki kelompok ini.
 
 | ID | Lencana | Nama | Deskripsi |
 | :-: | :-: | :-- | :-- |
