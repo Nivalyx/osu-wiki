@@ -71,12 +71,12 @@ Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang 
 
 ![](img/report-user-web-ID.png "Dialog laporan pada situs web osu!")
 
-1. Klik tombol titik tiga yang tertera di bawah nama pengguna dan pilih `Laporkan`.
-2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
+1. Klik tombol titik tiga yang ada di bawah nama pengguna dan pilih `Laporkan`.
+2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran ini.
 
 ### Forum
 
-![](img/report-user-forum-ID.png "Tombol \"Laporkan post\" pada forum")
+![](img/report-user-forum-ID.png "Tombol laporan pada forum")
 
 1. Layangkan kursormu ke atas postingan forum yang ingin kamu laporkan.
 2. Dari deretan tombol yang muncul pada pojok kanan atas postingan forum, klik tombol yang berlambang simbol peringatan.
@@ -84,21 +84,21 @@ Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang 
 
 ### Kolom komentar
 
-![](img/report-user-comment-ID.png "Tautan \"laporkan\" pada kolom komentar")
+![](img/report-user-comment-ID.png "Tautan laporan pada kolom komentar")
 
 1. Klik tautan `laporkan` yang tertera di bawah komentar.
 2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
 
 ### Beatmap
 
-![](img/report-beatmap-ID.png "Tombol \"Laporkan\" pada halaman beatmap")
+![](img/report-beatmap-ID.png "Tombol laporan pada halaman beatmap")
 
 1. Klik tombol titik tiga yang tertera pada halaman beatmap dan pilih `Laporkan`.
 2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
 
 ### Topik diskusi beatmap
 
-![](img/report-user-discussion-ID.png "Tautan \"laporkan\" pada halaman diskusi beatmap")
+![](img/report-user-discussion-ID.png "Tautan laporan pada halaman diskusi beatmap")
 
 1. Klik tautan `laporkan` yang tertera di bawah topik diskusi beatmap.
 2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
