@@ -19,7 +19,7 @@ Laporan yang terkirim secara tidak sengaja akan diabaikan. Meski begitu, penggun
 | Perilaku yang tidak pantas dari anggota [NAT](/wiki/People/Nomination_Assessment_Team) atau [GMT](/wiki/People/Global_Moderation_Team) | [Tim dukungan akun](/wiki/People/Account_support_team) melalui [support@ppy.sh](mailto:support@ppy.sh) |
 | Pelecehan seksual atau perilaku menyimpang yang berlebihan | Rujuk artikel [Melaporkan tindak pelecehan](/wiki/Reporting_bad_behaviour/Abuse) |
 
-Untuk segala bentuk pelanggaran lainnya, mohon ikuti instruksi di bawah ini.
+Untuk segala bentuk pelanggaran lainnya, ikuti instruksi di bawah ini.
 
 ## Obrolan permainan
 
