@@ -78,25 +78,25 @@ Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang 
 
 ![](img/report-user-forum-ID.png "Tombol laporan pada forum")
 
-1. Layangkan kursormu ke atas postingan forum yang ingin kamu laporkan.
-2. Dari deretan tombol yang muncul pada pojok kanan atas postingan forum, klik tombol yang berlambang simbol peringatan.
-3. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
+1. Layangkan kursormu ke atas postingan yang bermasalah.
+2. Dari deretan tombol yang muncul pada pojok kanan atas postingan, klik tombol yang berlambang simbol peringatan.
+3. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran ini.
 
 ### Kolom komentar
 
 ![](img/report-user-comment-ID.png "Tautan laporan pada kolom komentar")
 
-1. Klik tautan `laporkan` yang tertera di bawah komentar.
-2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
+1. Klik tautan `laporkan` yang ada di bawah komentar.
+2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran ini.
 
 ### Beatmap
 
 ![](img/report-beatmap-ID.png "Tombol laporan pada halaman beatmap")
 
-1. Klik tombol titik tiga yang tertera pada halaman beatmap dan pilih `Laporkan`.
-2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
+1. Klik tombol titik tiga yang ada pada halaman beatmap dan pilih `Laporkan`.
+2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran ini.
 
-### Topik diskusi beatmap
+### Diskusi beatmap
 
 ![](img/report-user-discussion-ID.png "Tautan laporan pada halaman diskusi beatmap")
 
