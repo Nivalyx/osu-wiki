@@ -30,20 +30,20 @@ Untuk segala bentuk pelanggaran lainnya, ikuti petunjuk-petunjuk di bawah ini.
 
 Perilaku yang menyimpang di dalam chat adalah pelanggaran yang paling umum terjadi. Untuk melaporkan hal ini, gunakan [perintah `!report`](https://osu.ppy.sh/community/forums/topics/34843), idealnya pada kanal di mana pelanggaran ini terjadi. Jangan takut untuk melapor: apabila pesan yang kamu tulis dimulai dengan `!report` dan diikuti oleh spasi, **pesanmu hanya akan bisa dilihat oleh para moderator** tanpa bisa dilihat oleh pengguna lain mana pun juga. Kamu juga bisa melapor melalui [menu permainan](#stable-reports) sebagaimana yang dijelaskan di bawah ini, atau melalui [halaman profil pengguna yang melanggar](#profile-page), apabila kamu masih merasa khawatir.
 
-Perintah ini dapat dikirim baik dengan mau pun tanpa penjelasan lebih lanjut sebagai berikut:
+Perintah ini bisa digunakan baik dengan atau tanpa penjelasan sebagai berikut:
 
 ```
 !report nama_pengguna
 !report nama_pengguna (penjelasan singkat mengenai pelanggaran yang terjadi)
 ```
 
-Apabila nama pengguna yang ingin kamu laporkan mengandung spasi, ganti semua spasi yang ada dengan garis bawah (\_) seperti pada contoh berikut:
+Apabila nama pengguna ini mengandung spasi, ganti semua spasi yang ada dengan garis bawah (\_) seperti pada contoh berikut:
 
 ```
 !report pengguna_yang_melanggar mengirimkan spam di #osu
 ```
 
-### Menu dalam permainan
+### Menu dalam permainan di osu!(stable) {id=stable-reports}
 
 ![](img/report-user-1-ID.png "Menu tindakan pengguna beserta tombol untuk melapor di dalamnya")
 
