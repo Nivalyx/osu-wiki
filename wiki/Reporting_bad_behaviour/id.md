@@ -67,9 +67,9 @@ Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang 
 
 ### Halaman profil
 
-![](img/report-user-profile-ID.png "Tombol \"Laporkan\" pada halaman profil pengguna")
+![](img/report-user-profile-ID.png "Tombol laporan pada halaman profil")
 
-![](img/report-user-web-ID.png "Dialog pelaporan pengguna pada situs web osu!")
+![](img/report-user-web-ID.png "Dialog laporan pada situs web osu!")
 
 1. Klik tombol titik tiga yang tertera di bawah nama pengguna dan pilih `Laporkan`.
 2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
