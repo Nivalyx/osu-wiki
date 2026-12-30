@@ -12,7 +12,7 @@ Laporan yang terkirim secara tidak sengaja akan diabaikan. Meskipun demikian, pe
 
 | Jenis pelanggaran | Pihak yang dapat dihubungi |
 | :-- | :-- |
-| Upaya scamming/phishing di dalam pesan pribadi | Kirimkan laporan seperti biasa |
+| Scamming/phishing di dalam pesan pribadi | Kirimkan laporan seperti biasa |
 | Pesan pribadi lainnya yang bersifat menghina/tidak pantas | **Tidak ada**: mohon [abaikan pengguna ini](/wiki/Client/Interface/Chat_console#daftar-perintah). Untuk mengabaikan seseorang secara permanen, gunakan fitur daftar abai (*ignore list*) yang terdapat pada menu [Options](/wiki/Client/Options) atau blokir pengguna ini melalui tombol yang terdapat pada halaman profil mereka. |
 | Konten yang tidak pantas dalam beatmap [Ranked](/wiki/Beatmap/Category#ranked)[^invalid-reports] | [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team) (NAT) atau [GMT](/wiki/People/Global_Moderation_Team), melalui situs web [BN Management](https://bn.mappersguild.com/reports) |
 | Perilaku yang tidak pantas dari anggota [Beatmap Nominator](/wiki/People/Beatmap_Nominators) | [NAT](/wiki/People/Nomination_Assessment_Team), melalui situs web [BN Management](https://bn.mappersguild.com/reports) |
