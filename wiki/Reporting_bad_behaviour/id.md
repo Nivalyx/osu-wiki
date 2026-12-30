@@ -52,7 +52,16 @@ Apabila nama pengguna ini mengandung spasi, ganti semua spasi yang ada dengan ga
 Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang melanggar:
 
 1. Klik nama pengguna yang ingin kamu laporkan dan pilih tombol merah yang bertuliskan `Laporkan Pengguna...`
-2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran yang bersangkutan (opsional).
+2. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran ini (opsional).
+
+### Chat reporting menu in osu!(lazer) {id=lazer-reports}
+
+![](img/report-lazer-1.png "Chat action menu with the report dialog")
+
+![](img/report-lazer-2.png "In-game report dialog")
+
+1. Right click or long press the offending user's username and press the red button titled `Report`.
+2. Select the category and add details (optional unless the chosen category is `Other (type below)`).
 
 ## Situs web
 
