@@ -10,7 +10,7 @@ tags:
 
 ![Contoh tampilan lencana kelompok pengguna](img/user-group-badge.png "Lencana kelompok pengguna pada halaman profil pengguna")
 
-Berikut ini adalah daftar **kelompok pengguna** yang sebagian besarnya terdiri dari para anggota komunitas yang membantu memelihara osu!. Hampir semua kelompok pengguna ini bisa dikenali dari warna [forum](/wiki/Community/Forum), warna [obrolan](/wiki/Client/Interface/Chat_console), [gelar pengguna](/wiki/Community/User_title), dan/atau lencana kelompok pengguna mereka.
+Berikut ini adalah daftar **kelompok pengguna** yang sebagian besarnya terdiri dari para anggota komunitas yang membantu untuk memelihara osu!. Hampir semua kelompok pengguna ini bisa dikenali dari warna [forum](/wiki/Community/Forum), warna [obrolan](/wiki/Client/Interface/Chat_console), [gelar pengguna](/wiki/Community/User_title), dan/atau lencana kelompok pengguna mereka.
 
 Klik pada lencana di bawah ini untuk membuka daftar grup yang terkait, atau klik nama masing-masing kelompok untuk mengunjungi artikel wiki kelompok ini.
 
