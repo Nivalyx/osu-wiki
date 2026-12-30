@@ -16,7 +16,7 @@ Pada daftar ini, kamu dapat mengeklik lencana kelompok yang tertera untuk meliha
 
 Clicking the badges will lead to the respective group listings, while the names link to the wiki articles.
 
-Klik pada lencana di bawah ini untuk melihat daftar grup yang terkait, atau klik nama untuk membuka artikel wiki.
+Klik pada lencana di bawah ini untuk mengakses daftar grup yang terkait, atau klik nama untuk membuka artikel wiki.
 
 | ID | Lencana | Nama | Deskripsi |
 | :-: | :-: | :-- | :-- |
