@@ -115,7 +115,7 @@ Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang 
 
 #### Papan peringkat beatmap
 
-![](img/report-score-beatmap-ID.png "Tombol \"Laporkan Skor\" pada papan peringkat beatmap")
+![](img/report-score-beatmap-ID.png "Tombol laporan pada permainan teratas di papan peringkat beatmap")
 
 1. Layangkan kursormu ke atas skor yang kamu anggap tidak wajar.
 2. Pada ujung kanan bilah skor, klik tombol titik tiga yang muncul dan pilih `Laporkan Skor`.
