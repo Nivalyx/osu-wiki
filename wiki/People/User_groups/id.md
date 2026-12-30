@@ -24,7 +24,7 @@ Klik pada lencana di bawah ini untuk membuka daftar grup yang terkait, atau klik
 | 26 |  | Tournament Staff[^private] | Users with extended [tournament management commands](/wiki/osu!_tournament_client/osu!tourney/Tournament_management_commands) |
 | 28 | [![BN](/wiki/shared/group/BN.png)](https://osu.ppy.sh/groups/28) | [Beatmap Nominators](/wiki/People/Beatmap_Nominators) | Users going above and beyond the call to ensure beatmaps get qualified |
 | 29 | ![BOT](/wiki/shared/group/BOT.png) | [Chat Bots](/wiki/Bot_account)[^private] | Akun-akun khusus yang dijalankan oleh layanan otomatis alih-alih manusia |
-| 31 | [![LVD](/wiki/shared/group/LVD.png)](https://osu.ppy.sh/groups/31) | [Project Loved](/wiki/People/Project_Loved_Team) | Recognising the beatmaps that the community loves most |
+| 31 | [![LVD](/wiki/shared/group/LVD.png)](https://osu.ppy.sh/groups/31) | [Project Loved](/wiki/People/Project_Loved_Team) | Mengapresiasi beatmap-beatmap yang paling dicintai oleh komunitas |
 | 32 | [![BN](/wiki/shared/group/BN-prob.png)](https://osu.ppy.sh/groups/32) | [Beatmap Nominators (Probationary)](/wiki/People/Beatmap_Nominators#probationary-beatmap-nominators) | Probationary BN that await a positive evaluation to confirm their presence in the team as a full member. |
 | 33 | ![PPY](/wiki/shared/group/PPY.png) | ppy[^private] | Dikhususkan untuk [peppy](/wiki/People/peppy), pembuat osu! |
 | 35 | [![FA](/wiki/shared/group/FA.png)](https://osu.ppy.sh/groups/35) | [Featured Artist](/wiki/People/Featured_Artists) | Para musisi yang sudah bermitra dengan osu! |
