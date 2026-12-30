@@ -123,4 +123,4 @@ Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang 
 
 ## Rujukan
 
-[^invalid-reports]: Tidak seperti kategori lainnya, beatmap Ranked tidak dapat dilaporkan melalui situs web.
+[^invalid-reports]: Tidak seperti pada kategori lainnya, beatmap Ranked tidak bisa dilaporkan melalui situs web.
