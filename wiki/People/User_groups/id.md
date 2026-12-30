@@ -28,8 +28,8 @@ Klik pada lencana di bawah ini untuk membuka daftar grup yang terkait, atau klik
 | 32 | [![BN](/wiki/shared/group/BN-prob.png)](https://osu.ppy.sh/groups/32) | [Beatmap Nominators (Probationary)](/wiki/People/Beatmap_Nominators#probationary-beatmap-nominators) | Probationary BN that await a positive evaluation to confirm their presence in the team as a full member. |
 | 33 | ![PPY](/wiki/shared/group/PPY.png) | ppy[^private] | Dikhususkan untuk [peppy](/wiki/People/peppy), pembuat osu! |
 | 35 | [![FA](/wiki/shared/group/FA.png)](https://osu.ppy.sh/groups/35) | [Featured Artist](/wiki/People/Featured_Artists) | Para musisi yang sudah bermitra dengan osu! |
-| 47 |  | Announce[^private] | Users with permission to send [announcement chat messages](/wiki/Announcement_messages) |
-| 48 | [![BSC](/wiki/shared/group/BSC.png)](https://osu.ppy.sh/groups/48) | [Beatmap Spotlight Curators](/wiki/People/Beatmap_Spotlight_Curators) | Responsible for selecting high-quality maps for the [Beatmap Spotlights](/wiki/Beatmap_Spotlights) |
+| 47 |  | Announce[^private] | Para pengguna dengan izin untuk mengirimkan [pesan pengumuman](/wiki/Announcement_messages) |
+| 48 | [![BSC](/wiki/shared/group/BSC.png)](https://osu.ppy.sh/groups/48) | [Beatmap Spotlight Curators](/wiki/People/Beatmap_Spotlight_Curators) | Bertanggung jawab menyeleksi map-map berkualitas untuk [Beatmap Spotlights](/wiki/Beatmap_Spotlights) |
 | 50 | [![TC](/wiki/shared/group/TC.png)](https://osu.ppy.sh/groups/50) | [Tournament Committee](/wiki/People/Tournament_Committee) | Helping ensure the [tournament](/wiki/Tournaments) and [contest](/wiki/Contests) scenes remain fair and fun for all |
 
 ## Notes
